@@ -521,7 +521,7 @@ const VIEWS = {};
 
 VIEWS.home = () => {
   const due = vocabPool().filter(v => S.srs[v.id] && S.srs[v.id].due <= Date.now()).length;
-  const newC = vocabPool().filter(v => !S.srs[v.id]).length;
+  const newC = uniqPool().length;
   const d = S.log[today()] || { n: 0, ok: 0 };
   const standalone = window.navigator.standalone || matchMedia('(display-mode: standalone)').matches;
   const cu = unitById(C.currentUnit) || {};
@@ -529,7 +529,7 @@ VIEWS.home = () => {
   const hr = new Date().getHours();
   const hi = hr < 5 ? 'До́брой но́чи' : hr < 12 ? 'До́брое у́тро' : hr < 18 ? 'До́брый день' : 'До́брый ве́чер';
   const tiles = [
-    ['flash', 'Flashcards', 'Ка́рточки', `${newC} new words`, due],
+    ['flash', 'Flashcards', 'Ка́рточки', `${newC} words · study all`, due],
     ['drill', 'Grammar', 'Грамма́тика', 'Test-style fill-ins', 0],
     ['listen', 'Listening', 'Слу́шать', 'Hear it, pick the meaning', 0],
     ['dictation', 'Dictation', 'Дикта́нт', 'Hear it, write it', 0],
@@ -570,7 +570,73 @@ VIEWS.home = () => {
 };
 
 /* ----- Flashcards with spaced repetition ----- */
-VIEWS.flash = () => {
+/* ----- Study all (Quizlet-style): every card once, then rounds of only the misses ----- */
+const uniqPool = () => { const seen = new Set(); return vocabPool().filter(v => !seen.has(v.ru) && seen.add(v.ru)); };
+VIEWS.studyall = (arg) => {
+  const pool = uniqPool(); const byId = Object.fromEntries(pool.map(v => [v.id, v]));
+  const key = selUnits().join(',');
+  let st = S.studyAll && S.studyAll.key === key && arg !== 'new' ? S.studyAll : null;
+  if (!st) st = S.studyAll = { key, round: 1, queue: shuffle(pool).map(v => v.id), missed: [], known: 0, roundSize: pool.length };
+  st.queue = st.queue.filter(id => byId[id]);
+  let dir = S.settings.flashDir || 'ru', flipped = false, card = null;
+  function next() {
+    const id = st.queue[0]; card = id ? { ...byId[id] } : null; flipped = false;
+    if (!card) return roundEnd();
+    card._front = dir === 'ru' || (dir === 'mix' && Math.random() < 0.5) ? 'ru' : 'en';
+    draw(); if (card._front === 'ru') TTS.say(card.ru);
+  }
+  function draw() {
+    const ru = `<div class="big" lang="ru">${esc(card.ru)}</div>`, en = `<div class="mid">${esc(card.en)}</div>`;
+    const done = st.roundSize - st.queue.length;
+    app.innerHTML = `${topbar('Ка́рточки · All', { backTo: 'flash' })}
+      <div class="chips" id="dir">${[['ru','RU → EN'],['en','EN → RU'],['mix','Mixed']].map(([k,l]) => `<button class="chip ${dir===k?'on':''}" data-d="${k}">${l}</button>`).join('')}</div>
+      <div class="progress"><i style="width:${(done / st.roundSize) * 100}%"></i></div>
+      <div class="card flash${flipped ? ' flipped' : ''}" id="fc">
+        ${card._front === 'ru' ? ru : en}
+        ${flipped ? `<hr style="width:60%;border:none;border-top:1px solid var(--line)">${card._front === 'ru' ? en : ru}` : '<div class="hint">Tap the card to flip</div>'}
+        <div class="row" style="flex:none;gap:8px"><button class="speak" data-say="${esc(card.ru)}">${ICON.spk} Hear</button><button class="speak" data-say="${esc(card.ru)}" data-slow="1">Slow</button></div>
+      </div>
+      <div style="height:12px"></div>
+      ${flipped ? `<div class="row"><button class="btn bad" id="again">Didn't know</button><button class="btn good" id="got">Knew it</button></div>`
+                : `<button class="btn block ghost" id="flip">Show answer</button>`}
+      <p class="hint center">Round ${st.round} · card ${done + 1} of ${st.roundSize} · ${st.missed.length} missed so far · progress saves automatically</p>`;
+    const flip = () => { flipped = true; draw(); if (card._front === 'en') TTS.say(card.ru); };
+    app.querySelector('#fc').onclick = e => { if (!e.target.closest('[data-say]') && !flipped) flip(); };
+    const f = app.querySelector('#flip'); if (f) f.onclick = flip;
+    const a = app.querySelector('#again'); if (a) a.onclick = () => grade(false);
+    const g = app.querySelector('#got'); if (g) g.onclick = () => grade(true);
+    app.querySelector('#dir').onclick = e => { const b = e.target.closest('[data-d]'); if (!b) return; dir = S.settings.flashDir = b.dataset.d; save(); next(); };
+  }
+  function grade(ok) {
+    st.queue.shift();
+    if (ok) st.known++; else st.missed.push(card.id);
+    const r = S.srs[card.id] || { box: 0, due: 0 };
+    if (ok) { r.box = Math.min(5, r.box + 1); r.due = Date.now() + BOX_DAYS[r.box] * DAY; } else { r.box = 1; r.due = Date.now(); }
+    S.srs[card.id] = r; logActivity('flash', ok); save(); next();
+  }
+  function roundEnd() {
+    const miss = st.missed.length, size = st.roundSize;
+    if (!miss) {
+      S.studyAll = null; save();
+      app.innerHTML = `${topbar('Ка́рточки · All', { backTo: 'flash' })}<div class="card center"><div class="score">✓</div><h2>You know all ${pool.length} cards!</h2><p class="muted">Finished in ${st.round} round${st.round > 1 ? 's' : ''}.</p><button class="btn block" data-go="studyall" data-arg="new">Start over from the top</button><div style="height:8px"></div><button class="btn block ghost" data-go="home">Home</button></div>`;
+      return;
+    }
+    app.innerHTML = `${topbar('Ка́рточки · All', { backTo: 'flash' })}<div class="card center">${ring(Math.round((size - miss) / size * 100), (size - miss) + '/' + size)}<h2>Round ${st.round} done</h2><p class="muted">You missed ${miss}. Next round is only those ${miss} cards, and it keeps going until you know them all.</p>
+      <button class="btn block" id="go">Study the ${miss} I missed</button><div style="height:8px"></div><button class="btn block ghost" data-go="studyall" data-arg="new">Restart all ${pool.length}</button></div>`; animateRings();
+    app.querySelector('#go').onclick = () => { st.round++; st.queue = shuffle(st.missed); st.missed = []; st.roundSize = st.queue.length; save(); next(); };
+  }
+  next();
+};
+
+VIEWS.flash = (arg) => {
+  if (arg !== 'srs') {
+    const n = uniqPool().length, sa = S.studyAll && S.studyAll.key === selUnits().join(',') ? S.studyAll : null;
+    app.innerHTML = `${topbar('Ка́рточки')}<p class="sub">Showing ${selUnits().map(unitLabel).join(', ')}. Change units on the home screen.</p>
+      <button class="mode wide" data-go="studyall" style="margin-bottom:10px"><div><span class="ru" lang="ru">Все ка́рточки</span><br><b>${sa ? `Continue: round ${sa.round}, ${sa.queue.length} left` : `Study all ${n} cards`}</b><br><small>Like Quizlet: go through every card, then repeat only the ones you missed until you know them all.</small></div></button>
+      ${sa ? `<button class="mode wide" data-go="studyall" data-arg="new" style="margin-bottom:10px"><div><b>Start over with all ${n}</b><br><small>Throws away the current round.</small></div></button>` : ''}
+      <button class="mode wide" data-go="flash" data-arg="srs"><div><span class="ru" lang="ru">Повторе́ние</span><br><b>Daily review (20 cards)</b><br><small>Spaced repetition: due cards plus a few new ones.</small></div></button>`;
+    return;
+  }
   const pool = vocabPool();
   const now = Date.now();
   const due = shuffle(pool.filter(v => S.srs[v.id] && S.srs[v.id].due <= now));
@@ -619,7 +685,7 @@ VIEWS.flash = () => {
     S.srs[card.id] = r; logActivity('flash', ok); save(); next();
   }
   function finish() {
-    app.innerHTML = `${topbar('Ка́рточки')}<div class="card center"><div class="score">✓</div><h2>Done for now</h2><p class="muted">Cards you missed came back until you got them. They'll show up again on the right day.</p><button class="btn block" data-go="flash">Another round</button><div style="height:8px"></div><button class="btn block ghost" data-go="home">Home</button></div>`;
+    app.innerHTML = `${topbar('Ка́рточки')}<div class="card center"><div class="score">✓</div><h2>Done for now</h2><p class="muted">Cards you missed came back until you got them. They'll show up again on the right day.</p><button class="btn block" data-go="flash" data-arg="srs">Another round</button><div style="height:8px"></div><button class="btn block ghost" data-go="home">Home</button></div>`;
   }
   next();
 };
