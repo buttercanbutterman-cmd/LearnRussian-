@@ -3800,6 +3800,62 @@
     [
      "четы́ре соба́ки",
      "four dogs"
+    ],
+    [
+     "джип",
+     "jeep, SUV"
+    ],
+    [
+     "кабриоле́т",
+     "convertible"
+    ],
+    [
+     "диза́йн",
+     "design"
+    ],
+    [
+     "де́вушка",
+     "young woman, girl"
+    ],
+    [
+     "принима́ть душ",
+     "to take a shower"
+    ],
+    [
+     "сове́т",
+     "advice, tip"
+    ],
+    [
+     "си́льный / си́льная",
+     "strong"
+    ],
+    [
+     "здоро́вый / здоро́вая",
+     "healthy"
+    ],
+    [
+     "перево́дчик",
+     "translator"
+    ],
+    [
+     "люби́мый / люби́мая",
+     "favorite"
+    ],
+    [
+     "на сте́нах",
+     "on the walls"
+    ],
+    [
+     "моби́льный телефо́н",
+     "cell phone"
+    ],
+    [
+     "распоря́док дня",
+     "daily routine, schedule"
+    ],
+    [
+     "Я из Новосиби́рска.",
+     "I'm from Novosibirsk."
     ]
    ],
    "grammar": [
@@ -6471,6 +6527,58 @@
      "four dogs"
     ],
     [
+     "джип",
+     "jeep, SUV"
+    ],
+    [
+     "кабриоле́т",
+     "convertible"
+    ],
+    [
+     "диза́йн",
+     "design"
+    ],
+    [
+     "принима́ть душ",
+     "to take a shower"
+    ],
+    [
+     "сове́т",
+     "advice, tip"
+    ],
+    [
+     "си́льный / си́льная",
+     "strong"
+    ],
+    [
+     "здоро́вый / здоро́вая",
+     "healthy"
+    ],
+    [
+     "перево́дчик",
+     "translator"
+    ],
+    [
+     "люби́мый / люби́мая",
+     "favorite"
+    ],
+    [
+     "на сте́нах",
+     "on the walls"
+    ],
+    [
+     "моби́льный телефо́н",
+     "cell phone"
+    ],
+    [
+     "распоря́док дня",
+     "daily routine, schedule"
+    ],
+    [
+     "Я из Новосиби́рска.",
+     "I'm from Novosibirsk."
+    ],
+    [
      "Как зову́т ва́шу ма́му?",
      "What is your mom's name?"
     ],
@@ -6733,6 +6841,30 @@
     [
      "Как ва́ша фами́лия?",
      "What is your last name?"
+    ],
+    [
+     "У вас большо́й дом?",
+     "Is your house big?"
+    ],
+    [
+     "У вас есть моби́льный телефо́н?",
+     "Do you have a cell phone?"
+    ],
+    [
+     "Что есть в ва́шей люби́мой ко́мнате?",
+     "What's in your favorite room?"
+    ],
+    [
+     "В ва́шей ко́мнате лежи́т ковёр на полу́?",
+     "Is there a rug on the floor in your room?"
+    ],
+    [
+     "Что виси́т в ва́шей люби́мой ко́мнате на сте́нах?",
+     "What hangs on the walls in your favorite room?"
+    ],
+    [
+     "Где стои́т ваш компью́тер?",
+     "Where is your computer?"
     ]
    ],
    "grammar": [
@@ -6811,6 +6943,14 @@
     {
      "t": "Ch 6: numbers + nouns",
      "b": "1 (21, 31) → normal: оди́н брат, одна́ сестра́, одно́ окно́. 2–4 (22–24) → genitive singular: <b>два</b> бра́та / окна́, <b>две</b> сестры́ (две for she-words), три этажа́. 5–20 → genitive plural (Unit 7): пять часо́в."
+    },
+    {
+     "t": "Week 15: the 5 jobs of the genitive",
+     "b": "1) After prepositions <b>у, из</b>: У меня́ есть маши́на. Я из Новосиби́рска. 2) Having: У Ма́ши есть кот. 3) Not having / not there: У меня́ нет <b>кота́</b>. 4) Of / whose: Э́то кварти́ра <b>Вади́ма</b>. 5) Quantity: У Ко́ли две <b>ко́шки</b>. У Ка́ти три <b>бра́та</b>. The <b>owner is always genitive</b>, and so is the thing you <b>don't</b> have. Examples: У <b>но́вого профе́ссора</b> сего́дня четы́ре заня́тия. (The new professor has four classes today.) У <b>э́той си́ней маши́ны</b> краси́вый диза́йн. (This blue car has a nice design.) У <b>твоего́ па́пы</b> есть джип? (Does your dad have a jeep?) У <b>э́той краси́вой де́вушки</b> но́вый кабриоле́т. (This pretty girl has a new convertible.)"
+    },
+    {
+     "t": "Week 15: asking где or куда back",
+     "b": "If the sentence is about <b>going</b>, ask <b>Куда́…?</b>; if it's about <b>being / living / studying</b> somewhere, ask <b>Где…?</b> Ю́ля идёт в кино́ → <b>Куда́</b> Ю́ля идёт? · Влади́мир и Дми́трий живу́т в Москве́ → <b>Где</b> они́ живу́т? · То́ни е́дет в Ме́мфис → <b>Куда́</b> он е́дет? · Да́ша у́чится в Ки́евском университе́те → <b>Где</b> она́ у́чится?"
     },
     {
      "t": "Most-missed traps",
@@ -8291,6 +8431,292 @@
      ],
      "why": "Oral exam Part 2: translate the question at sight.",
      "en": "What color is your backpack?"
+    },
+    {
+     "q": "Ю́ля идёт в кино́. → ___ Ю́ля идёт?",
+     "a": "Куда́",
+     "opts": [
+      "Где",
+      "Когда́",
+      "Как"
+     ],
+     "why": "Going → ask куда́.",
+     "en": "Yulia is going to the movies. → Where is Yulia going?"
+    },
+    {
+     "q": "Влади́мир и Дми́трий живу́т в Москве́. → ___ они́ живу́т?",
+     "a": "Где",
+     "opts": [
+      "Куда́",
+      "Когда́",
+      "Чей"
+     ],
+     "why": "Living somewhere → ask где.",
+     "en": "Vladimir and Dmitry live in Moscow. → Where do they live?"
+    },
+    {
+     "q": "То́ни е́дет в Ме́мфис. → ___ он е́дет?",
+     "a": "Куда́",
+     "opts": [
+      "Где",
+      "Отку́да",
+      "Когда́"
+     ],
+     "why": "Going → ask куда́.",
+     "en": "Tony is going to Memphis. → Where is he going?"
+    },
+    {
+     "q": "Да́ша у́чится в Ки́евском университе́те. → ___ она́ у́чится?",
+     "a": "Где",
+     "opts": [
+      "Куда́",
+      "Что",
+      "Как"
+     ],
+     "why": "Studying somewhere → ask где.",
+     "en": "Dasha studies at Kyiv University. → Where does she study?"
+    },
+    {
+     "q": "У ___ профе́ссора сего́дня четы́ре заня́тия. (но́вый)",
+     "a": "но́вого",
+     "opts": [
+      "но́вый",
+      "но́вой",
+      "но́вом"
+     ],
+     "why": "Owner in genitive, he-word adjective → ‑ого.",
+     "en": "The new professor has four classes today."
+    },
+    {
+     "q": "У э́той ___ маши́ны краси́вый диза́йн. (си́ний)",
+     "a": "си́ней",
+     "opts": [
+      "си́него",
+      "си́няя",
+      "си́ний"
+     ],
+     "why": "She-word, soft adjective in genitive → ‑ей.",
+     "en": "This blue car has a nice design."
+    },
+    {
+     "q": "У ___ ма́мы есть кра́сная маши́на. (моя́)",
+     "a": "мое́й",
+     "opts": [
+      "моя́",
+      "моего́",
+      "мою́"
+     ],
+     "why": "Genitive she-word: моя́ → мое́й.",
+     "en": "My mom has a red car."
+    },
+    {
+     "q": "У ___ па́пы есть джип? (твой)",
+     "a": "твоего́",
+     "opts": [
+      "твое́й",
+      "твой",
+      "твою́"
+     ],
+     "why": "па́па is a guy → he-word genitive твоего́.",
+     "en": "Does your dad have a jeep?"
+    },
+    {
+     "q": "У э́той ___ де́вушки но́вый кабриоле́т. (краси́вая)",
+     "a": "краси́вой",
+     "opts": [
+      "краси́вого",
+      "краси́вая",
+      "краси́вую"
+     ],
+     "why": "She-word adjective in genitive → ‑ой.",
+     "en": "This pretty girl has a new convertible."
+    },
+    {
+     "q": "— У Бо́бби есть кот? — Нет, у него́ нет ___.",
+     "a": "кота́",
+     "opts": [
+      "кот",
+      "коту́",
+      "ко́те"
+     ],
+     "why": "Not having → genitive: кот → кота́.",
+     "en": "Does Bobby have a cat? No, he doesn't have a cat."
+    },
+    {
+     "q": "У Ко́ли две ___. (ко́шка)",
+     "a": "ко́шки",
+     "opts": [
+      "ко́шка",
+      "ко́шку",
+      "ко́шек"
+     ],
+     "why": "2–4 → genitive singular; after к write и.",
+     "en": "Kolya has two cats."
+    },
+    {
+     "q": "У Ка́ти три ___. (брат)",
+     "a": "бра́та",
+     "opts": [
+      "брат",
+      "бра́тья",
+      "бра́тов"
+     ],
+     "why": "2–4 → genitive singular.",
+     "en": "Katya has three brothers."
+    },
+    {
+     "q": "Я из ___. (Новосиби́рск)",
+     "a": "Новосиби́рска",
+     "opts": [
+      "Новосиби́рске",
+      "Новосиби́рск",
+      "Новосиби́рску"
+     ],
+     "why": "из + genitive: he-word + ‑а.",
+     "en": "I'm from Novosibirsk."
+    },
+    {
+     "q": "Мы хоти́м писа́ть пи́сьма, но мы ___ у́жинать до́ма.",
+     "a": "должны́",
+     "opts": [
+      "до́лжен",
+      "должна́",
+      "хоти́м"
+     ],
+     "why": "мы → должны́.",
+     "en": "We want to write letters, but we have to eat dinner at home."
+    },
+    {
+     "q": "Ты ___ у́жинать в рестора́не, но ты до́лжен занима́ться.",
+     "a": "хо́чешь",
+     "opts": [
+      "хочу́",
+      "хо́чет",
+      "хоти́те"
+     ],
+     "why": "ты → хо́чешь.",
+     "en": "You want to eat dinner at a restaurant, but you have to study."
+    },
+    {
+     "q": "Ви́ктор хо́чет слу́шать му́зыку, но он ___ писа́ть упражне́ния.",
+     "a": "до́лжен",
+     "opts": [
+      "должна́",
+      "должны́",
+      "хо́чет"
+     ],
+     "why": "Ви́ктор is a guy → до́лжен.",
+     "en": "Victor wants to listen to music, but he has to write exercises."
+    },
+    {
+     "q": "Они́ ___ отдыха́ть, но они́ должны́ рабо́тать.",
+     "a": "хотя́т",
+     "opts": [
+      "хо́чут",
+      "хоти́те",
+      "хо́чет"
+     ],
+     "why": "они́ → хотя́т.",
+     "en": "They want to relax, but they have to work."
+    },
+    {
+     "q": "У меня́ тест в пя́тницу. Я ___ занима́ться. (guy)",
+     "a": "до́лжен",
+     "opts": [
+      "свобо́ден",
+      "должна́",
+      "хочу́ не"
+     ],
+     "why": "Test on Friday → I have to study.",
+     "en": "I have a test on Friday. I have to study."
+    },
+    {
+     "q": "Я хочу́ быть си́льной и здоро́вой. Я ___ ложи́ться спать по́здно. (girl)",
+     "a": "не должна́",
+     "opts": [
+      "должна́",
+      "не до́лжен",
+      "хочу́"
+     ],
+     "why": "Healthy → I shouldn't go to bed late; girl → не должна́.",
+     "en": "I want to be strong and healthy. I shouldn't go to bed late."
+    },
+    {
+     "q": "Ми́ша и А́ня ___ ложи́ться спать в оди́ннадцать часо́в. (advice)",
+     "a": "должны́",
+     "opts": [
+      "до́лжен",
+      "должна́",
+      "хотя́т не"
+     ],
+     "why": "Two people → должны́.",
+     "en": "Misha and Anya should go to bed at eleven."
+    },
+    {
+     "q": "В семь часо́в я встаю́ и ___ душ.",
+     "a": "принима́ю",
+     "opts": [
+      "принима́ет",
+      "принима́ешь",
+      "принима́ть"
+     ],
+     "why": "я → принима́ю (take a shower = принима́ть душ).",
+     "en": "At seven I get up and take a shower."
+    },
+    {
+     "q": "Что ___ в ва́шей люби́мой ко́мнате на сте́нах?",
+     "a": "виси́т",
+     "opts": [
+      "стои́т",
+      "лежи́т",
+      "живёт"
+     ],
+     "why": "On the walls → висе́ть.",
+     "en": "What hangs on the walls in your favorite room?"
+    },
+    {
+     "q": "Где ___ ваш компью́тер?",
+     "a": "стои́т",
+     "opts": [
+      "виси́т",
+      "лежи́т",
+      "сто́ят"
+     ],
+     "why": "A computer stands on a desk → стои́т.",
+     "en": "Where is your computer?"
+    },
+    {
+     "q": "Oral exam, say in Russian: When do you have breakfast?",
+     "a": "Во ско́лько вы за́втракаете?",
+     "opts": [
+      "Во ско́лько вы за́втрак?",
+      "Когда́ вы за́втракаешь?",
+      "Во ско́лько вы обе́даете?"
+     ],
+     "why": "Oral exam Part 2.",
+     "en": "When (at what time) do you have breakfast?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Is your house big?",
+     "a": "У вас большо́й дом?",
+     "opts": [
+      "Ваш дом больша́я?",
+      "У вас больша́я дом?",
+      "Вы большо́й дом?"
+     ],
+     "why": "Oral exam Part 2.",
+     "en": "Is your house big?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Do you have a cell phone?",
+     "a": "У вас есть моби́льный телефо́н?",
+     "opts": [
+      "Вы есть моби́льный телефо́н?",
+      "У вас есть моби́льная телефо́н?",
+      "У вас нет моби́льный телефо́н?"
+     ],
+     "why": "Oral exam Part 2.",
+     "en": "Do you have a cell phone?"
     }
    ]
   }
