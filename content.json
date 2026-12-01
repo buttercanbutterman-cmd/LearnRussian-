@@ -1,5 +1,5 @@
 {
- "version": "2026-11-19",
+ "version": "2026-12-01",
  "course": "RUSS 1110 · Golosa Book 1",
  "currentUnit": 6,
  "units": [
@@ -4899,6 +4899,1860 @@
      "en": "My sofa is dark blue."
     }
    ]
+  },
+  {
+   "id": 7,
+   "short": "Повторе́ние",
+   "title": "Повторе́ние · Уро́ки 1–6",
+   "en": "Chapters 1–6 review & oral exam",
+   "vocab": [
+    [
+     "Как вас зову́т?",
+     "What is your name?"
+    ],
+    [
+     "Как зову́т ва́шу ма́му?",
+     "What is your mom's name?"
+    ],
+    [
+     "Как зову́т ва́шего па́пу?",
+     "What is your dad's name?"
+    ],
+    [
+     "Где вы живёте?",
+     "Where do you live?"
+    ],
+    [
+     "Где живу́т ва́ши ма́ма и па́па?",
+     "Where do your mom and dad live?"
+    ],
+    [
+     "У вас есть сестра́? У вас есть брат?",
+     "Do you have a sister? A brother?"
+    ],
+    [
+     "Где живёт ваш брат?",
+     "Where does your brother live?"
+    ],
+    [
+     "Где вы у́читесь?",
+     "Where do you study (go to school)?"
+    ],
+    [
+     "Кака́я у вас маши́на?",
+     "What kind of car do you have?"
+    ],
+    [
+     "Како́й у вас рюкза́к?",
+     "What kind of backpack do you have?"
+    ],
+    [
+     "Что у вас в рюкзаке́?",
+     "What's in your backpack?"
+    ],
+    [
+     "Каки́е языки́ вы зна́ете?",
+     "What languages do you know?"
+    ],
+    [
+     "Како́й язы́к вы изуча́ете?",
+     "What language are you studying?"
+    ],
+    [
+     "На како́м языке́ вы говори́те до́ма?",
+     "What language do you speak at home?"
+    ],
+    [
+     "На како́м языке́ говоря́т ва́ши роди́тели?",
+     "What language do your parents speak?"
+    ],
+    [
+     "На како́м языке́ вы хорошо́ пи́шете и чита́ете?",
+     "In what language do you write and read well?"
+    ],
+    [
+     "Вы хорошо́ понима́ете по-ру́сски?",
+     "Do you understand Russian well?"
+    ],
+    [
+     "Ваш университе́т большо́й и́ли ма́ленький?",
+     "Is your university big or small?"
+    ],
+    [
+     "Почему́ вы у́читесь в э́том университе́те?",
+     "Why do you study at this university?"
+    ],
+    [
+     "На како́м вы ку́рсе?",
+     "What year are you in?"
+    ],
+    [
+     "Что вы изуча́ете?",
+     "What do you study?"
+    ],
+    [
+     "Кака́я у вас специа́льность?",
+     "What is your major?"
+    ],
+    [
+     "Почему́ вы изуча́ете ру́сский язы́к?",
+     "Why do you study Russian?"
+    ],
+    [
+     "Вы ду́маете, что ру́сский язы́к тру́дный?",
+     "Do you think Russian is hard?"
+    ],
+    [
+     "На каки́х языка́х вы говори́те?",
+     "What languages do you speak?"
+    ],
+    [
+     "Како́й иностра́нный язы́к вы изуча́ли в шко́ле?",
+     "What foreign language did you study in school?"
+    ],
+    [
+     "Где вы обы́чно занима́етесь?",
+     "Where do you usually do homework?"
+    ],
+    [
+     "Кто вы по национа́льности?",
+     "What nationality are you?"
+    ],
+    [
+     "Кто по национа́льности ва́ша ба́бушка?",
+     "What nationality is your grandma?"
+    ],
+    [
+     "Како́й сего́дня день?",
+     "What day is it today?"
+    ],
+    [
+     "В каки́е дни у вас ру́сский язы́к?",
+     "What days do you have Russian?"
+    ],
+    [
+     "В каки́е дни вы не у́читесь?",
+     "What days don't you have class?"
+    ],
+    [
+     "Ско́лько сейча́с вре́мени?",
+     "What time is it now?"
+    ],
+    [
+     "Во ско́лько у вас ру́сский язы́к?",
+     "What time do you have Russian?"
+    ],
+    [
+     "Во ско́лько вы обы́чно встаёте?",
+     "What time do you usually get up?"
+    ],
+    [
+     "Что вы обы́чно де́лаете у́тром?",
+     "What do you usually do in the morning?"
+    ],
+    [
+     "Во ско́лько вы за́втракаете?",
+     "What time do you eat breakfast?"
+    ],
+    [
+     "Что вы де́лаете днём?",
+     "What do you do in the afternoon?"
+    ],
+    [
+     "Во ско́лько вы обе́даете?",
+     "What time do you eat lunch?"
+    ],
+    [
+     "Что вы обы́чно де́лаете ве́чером?",
+     "What do you usually do in the evening?"
+    ],
+    [
+     "Во ско́лько вы у́жинаете?",
+     "What time do you eat dinner?"
+    ],
+    [
+     "Во ско́лько вы ложи́тесь спать?",
+     "What time do you go to bed?"
+    ],
+    [
+     "Вы живёте в до́ме, кварти́ре и́ли общежи́тии?",
+     "Do you live in a house, apartment or dorm?"
+    ],
+    [
+     "Где живу́т ва́ши роди́тели?",
+     "Where do your parents live?"
+    ],
+    [
+     "У них большо́й дом?",
+     "Do they have a big house?"
+    ],
+    [
+     "Ско́лько ко́мнат в до́ме?",
+     "How many rooms are in the house?"
+    ],
+    [
+     "Каки́е э́то ко́мнаты?",
+     "Which rooms are they?"
+    ],
+    [
+     "Кака́я ко́мната са́мая больша́я?",
+     "Which room is the biggest?"
+    ],
+    [
+     "Кака́я ме́бель в ва́шей ко́мнате?",
+     "What furniture is in your room?"
+    ],
+    [
+     "Что виси́т на стене́ в ва́шей ко́мнате?",
+     "What hangs on the wall in your room?"
+    ],
+    [
+     "Что лежи́т на полу́?",
+     "What's on the floor?"
+    ],
+    [
+     "Како́го цве́та ковёр в ва́шей ко́мнате?",
+     "What color is the rug in your room?"
+    ],
+    [
+     "У вас в гости́ной есть дива́н?",
+     "Is there a couch in your living room?"
+    ],
+    [
+     "Како́го цве́та ва́ша маши́на?",
+     "What color is your car?"
+    ],
+    [
+     "У вас в гости́ной есть кре́сло?",
+     "Is there an armchair in your living room?"
+    ],
+    [
+     "У вас есть да́ча?",
+     "Do you have a dacha?"
+    ],
+    [
+     "Вы у́читесь и́ли рабо́таете?",
+     "Do you study or work?"
+    ],
+    [
+     "В каки́е дни вы рабо́таете?",
+     "On what days do you work?"
+    ],
+    [
+     "Когда́ вы отдыха́ете?",
+     "When do you rest?"
+    ],
+    [
+     "Как вы отдыха́ете?",
+     "How do you rest?"
+    ],
+    [
+     "Что вы лю́бите де́лать в суббо́ту и в воскресе́нье?",
+     "What do you like to do on Saturday and Sunday?"
+    ],
+    [
+     "Вы лю́бите жить в ма́леньком и́ли в большо́м го́роде?",
+     "Do you like to live in a small or a big city?"
+    ],
+    [
+     "Вы лю́бите О́ксфорд?",
+     "Do you like Oxford?"
+    ],
+    [
+     "Како́й ваш люби́мый день неде́ли?",
+     "What is your favorite day of the week?"
+    ],
+    [
+     "Кто ваш люби́мый писа́тель?",
+     "Who is your favorite writer?"
+    ],
+    [
+     "Како́й ваш люби́мый фильм?",
+     "What is your favorite film?"
+    ],
+    [
+     "У вас есть де́ти?",
+     "Do you have children?"
+    ],
+    [
+     "Вы лю́бите чита́ть ру́сские газе́ты?",
+     "Do you like to read Russian newspapers?"
+    ],
+    [
+     "Вы лю́бите спорт?",
+     "Do you like sports?"
+    ],
+    [
+     "У вас есть ко́шка и́ли соба́ка?",
+     "Do you have a cat or a dog?"
+    ],
+    [
+     "Как их зову́т?",
+     "What are their names?"
+    ],
+    [
+     "Как ва́ша фами́лия?",
+     "What is your last name?"
+    ]
+   ],
+   "grammar": [
+    {
+     "t": "How to use this review",
+     "b": "This is the Chapters 1–6 review for the final and the oral exam. The drills mix every chapter. The flashcards are the exact oral exam questions (Russian ↔ English). In <b>Listen</b> / dictation you can hear the exam questions read out loud, and in <b>Call А́ня → Oral exam</b> she asks you the real exam questions one at a time."
+    },
+    {
+     "t": "Ch 1: names, ты/вы, gender",
+     "b": "<b>Меня́ зову́т Рид.</b> = My name is Reid. <b>Как вас зову́т?</b> (formal) / <b>Как тебя́ зову́т?</b> (casual). <b>ты</b> = one friend; <b>вы</b> = teacher, stranger, or several people. Gender: consonant/‑й = he-word (стол, музе́й); ‑а/‑я = she-word (ма́ма, неде́ля); ‑о/‑е = it-word (окно́, пла́тье). Guys ending in ‑а are still he-words: па́па, де́душка. ‑ь words must be memorized: слова́рь (he), крова́ть (she)."
+    },
+    {
+     "t": "Ch 1–2: my / your / his / her",
+     "b": "<b>мой</b> (he-word) · <b>моя́</b> (she-word) · <b>моё</b> (it-word) · <b>мои́</b> (plural). Same pattern: твой/твоя́/твоё/твои́, ваш/ва́ша/ва́ше/ва́ши, наш/на́ша/на́ше/на́ши. <b>его́</b> (his), <b>её</b> (her), <b>их</b> (their) never change."
+    },
+    {
+     "t": "Ch 2: plurals + 7-letter rule",
+     "b": "he-word +<b>ы</b> (стол → столы́); ‑а → <b>ы</b> (маши́на → маши́ны); ‑й/‑ь/‑я → <b>и</b> (музе́и, крова́ти, неде́ли); ‑о → <b>а</b> (о́кна); ‑е → <b>я</b> (пла́тья). <b>7-letter rule:</b> after г к х ж ш щ ч write <b>и</b>, never ы: кни́ги, рюкзаки́, Ма́ши."
+    },
+    {
+     "t": "Ch 2: adjectives + colors",
+     "b": "<b>но́вый / но́вая / но́вое / но́вые</b> (new). Stressed: большо́й/больша́я/большо́е/больши́е. Soft: си́ний/си́няя/си́нее/си́ние. Colors: бе́лый white, чёрный black, кра́сный red, си́ний dark blue, голубо́й light blue, зелёный green, жёлтый yellow, се́рый gray, кори́чневый brown. <b>Како́го цве́та ва́ша маши́на?</b> = What color is your car?"
+    },
+    {
+     "t": "Ch 2: чей / какой / это / этот",
+     "b": "<b>чей / чья / чьё / чьи</b> = whose (matches the thing). <b>како́й / кака́я / како́е / каки́е</b> = what kind. <b>Э́то</b> = 'this is' and never changes (Э́то моя́ маши́на). <b>э́тот / э́та / э́то / э́ти</b> = 'this ___' (э́тот стол, э́та кни́га)."
+    },
+    {
+     "t": "Ch 3: verb types + languages",
+     "b": "Е-type <b>знать</b>: зна́ю, зна́ешь, зна́ет, зна́ем, зна́ете, зна́ют (also чита́ть, понима́ть, рабо́тать, де́лать, изуча́ть, жить → живу́…живу́т). И-type <b>говори́ть</b>: говорю́, говори́шь, говори́т, говори́м, говори́те, говоря́т. With говори́ть/чита́ть/писа́ть/понима́ть use <b>по-ру́сски</b>; with знать/изуча́ть use <b>ру́сский язы́к</b>. <b>На како́м языке́ вы говори́те?</b>"
+    },
+    {
+     "t": "Ch 3: nationality",
+     "b": "<b>Кто вы по национа́льности?</b> → Я <b>америка́нец</b> (guy) / <b>америка́нка</b> (girl). ру́сский / ру́сская, англича́нин / англича́нка, мексика́нец / мексика́нка, кана́дец / кана́дка."
+    },
+    {
+     "t": "Ch 3–4: prepositional (где? о чём?)",
+     "b": "Most nouns → <b>‑е</b> (в Москве́, в университе́те). ‑ия/‑ие → <b>‑ии</b> (в Росси́и, в общежи́тии). Adjectives: he/it → <b>‑ом</b> (на тре́тьем ку́рсе), she → <b>‑ой</b> (в большо́й библиоте́ке). <b>в</b> = inside; <b>на</b> = events and fixed places: на ле́кции, на рабо́те, на ку́рсе, на факульте́те, на ку́хне, на этаже́."
+    },
+    {
+     "t": "Ch 4: учиться / изучать / заниматься",
+     "b": "<b>учи́ться</b> = go to school (where): Я учу́сь в университе́те. <b>изуча́ть</b> = a subject (what): Я изуча́ю биоло́гию. <b>занима́ться</b> = do homework (where/when): Я занима́юсь до́ма. Year: <b>На како́м вы ку́рсе?</b> → на пе́рвом / второ́м / <b>тре́тьем</b> / четвёртом ку́рсе."
+    },
+    {
+     "t": "Ch 4: accusative + любить + past",
+     "b": "After люби́ть, изуча́ть, чита́ть, знать, слу́шать only she-words change: ‑а → <b>‑у</b>, ‑я → <b>‑ю</b>, ‑ая → <b>‑ую</b> (Я люблю́ ру́сск<b>ую</b> му́зык<b>у</b>). люблю́ (extra л), лю́бишь… лю́бят. Past: drop ‑ть, add <b>‑л</b> (guy) / <b>‑ла</b> (girl) / <b>‑ли</b> (plural); ‑ся verbs: занима́лся / занима́лась."
+    },
+    {
+     "t": "Ch 4: и / а / но, тоже / также, потому что",
+     "b": "<b>и</b> = and (same), <b>а</b> = and/whereas (contrast), <b>но</b> = but. <b>то́же</b> = too (2 people, 1 thing): Брат то́же лю́бит пи́ццу. <b>та́кже</b> = also (1 person, 2 things). <b>Почему́?</b> → <b>потому́ что</b>. <b>Я ду́маю, что…</b> = I think that…"
+    },
+    {
+     "t": "Ch 5: days + time",
+     "b": "в + accusative: в понеде́льник, <b>во</b> вто́рник, в сре́д<b>у</b>, в четве́рг, в пя́тниц<b>у</b>, в суббо́т<b>у</b>, в воскресе́нье. <b>Ско́лько сейча́с вре́мени?</b> / <b>Во ско́лько?</b> 1 час · 2–4 часа́ · 5–12 часо́в. у́тром, днём, ве́чером, но́чью. ра́но / по́здно."
+    },
+    {
+     "t": "Ch 5: routine verbs + how often",
+     "b": "встава́ть (встаю́), за́втракать, обе́дать, у́жинать, одева́ться, отдыха́ть, ложи́ться спать (ложу́сь), опа́здывать на. всегда́, ка́ждый день, ча́сто, обы́чно, иногда́, ре́дко, <b>никогда́ не</b> (needs не)."
+    },
+    {
+     "t": "Ch 5: где vs куда, going",
+     "b": "<b>где</b> + ‑е (в библиоте́ке, до́ма, здесь, там) vs <b>куда́</b> + ‑у (в библиоте́ку, домо́й, сюда́, туда́). Right now / one trip: <b>идти́</b> (иду́…иду́т) on foot, <b>е́хать</b> (е́ду…е́дут) by vehicle. Habit / round trip: <b>ходи́ть</b> (хожу́…хо́дят), <b>е́здить</b> (е́зжу…е́здят). е́хать <b>на</b> маши́не / авто́бусе / метро́."
+    },
+    {
+     "t": "Ch 5–6: должен, свободен, хотеть, invitations",
+     "b": "<b>до́лжен / должна́ / должны́</b> + infinitive = have to. <b>свобо́ден / свобо́дна / свобо́дны</b> = free. <b>хоте́ть</b>: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т. <b>Дава́й(те) пойдём в кино́!</b> → <b>С удово́льствием!</b> / Нет, извини́те, я до́лжен занима́ться."
+    },
+    {
+     "t": "Ch 6: rooms, furniture, стоит/висит/лежит",
+     "b": "ку́хня, столо́вая, гости́ная, спа́льня, ва́нная (adjective endings: в гости́н<b>ой</b>), кабине́т. Furniture standing → <b>стои́т/стоя́т</b>; on the wall → <b>виси́т/вися́т</b>; lying flat → <b>лежи́т/лежа́т</b>. на стене́ (on the wall), на полу́ (on the floor)."
+    },
+    {
+     "t": "Ch 6: genitive",
+     "b": "he/it: noun <b>‑а/‑я</b>, adjective <b>‑ого/‑его</b>; she: noun <b>‑ы/‑и</b>, adjective <b>‑ой/‑ей</b>. Uses: <b>у</b> + gen + есть (У бра́та есть маши́на); <b>нет</b> + gen (У меня́ нет маши́ны; Его́ нет); <b>из</b> + gen (Я из Миссиси́пи); whose / of (маши́на моего́ отца́). Pronouns: меня́, тебя́, его́ (у него́), её (у неё), нас, вас, их (у них). Fleeting vowels: оте́ц → отца́, ковёр → ковра́."
+    },
+    {
+     "t": "Ch 6: numbers + nouns",
+     "b": "1 (21, 31) → normal: оди́н брат, одна́ сестра́, одно́ окно́. 2–4 (22–24) → genitive singular: <b>два</b> бра́та / окна́, <b>две</b> сестры́ (две for she-words), три этажа́. 5–20 → genitive plural (Unit 7): пять часо́в."
+    },
+    {
+     "t": "Most-missed traps",
+     "b": "1) говорю́ <b>по-ру́сски</b> but изуча́ю <b>ру́сский язы́к</b>. 2) учи́ться / изуча́ть / занима́ться. 3) в сре́д<b>у</b>, <b>во</b> вто́рник. 4) час / часа́ / часо́в. 5) где ‑е vs куда́ ‑у. 6) идти́ (now) vs ходи́ть (habit). 7) никогда́ <b>не</b>. 8) guy forms: до́лжен, свобо́ден, чита́л, америка́нец. 9) есть = normal, нет = genitive. 10) 2–4 + genitive singular. 11) па́па → <b>его́</b> нет. 12) no ы after г к х ж ш щ ч."
+    }
+   ],
+   "drills": [
+    {
+     "q": "___ зову́т Рид.",
+     "a": "Меня́",
+     "opts": [
+      "Мне",
+      "Я",
+      "Мой"
+     ],
+     "why": "My name is… = Меня́ зову́т…",
+     "en": "My name is Reid."
+    },
+    {
+     "q": "Как ___ зову́т? (asking your teacher)",
+     "a": "вас",
+     "opts": [
+      "тебя́",
+      "вы",
+      "ты"
+     ],
+     "why": "Teacher = formal вы → вас.",
+     "en": "What is your name?"
+    },
+    {
+     "q": "Э́то ___ ма́ма.",
+     "a": "моя́",
+     "opts": [
+      "мой",
+      "моё",
+      "мои́"
+     ],
+     "why": "ма́ма is a she-word → моя́.",
+     "en": "This is my mom."
+    },
+    {
+     "q": "Э́то ___ па́па.",
+     "a": "мой",
+     "opts": [
+      "моя́",
+      "моё",
+      "мои́"
+     ],
+     "why": "па́па is a guy, so he-word → мой.",
+     "en": "This is my dad."
+    },
+    {
+     "q": "Где ___ окно́? (your, вы)",
+     "a": "ва́ше",
+     "opts": [
+      "ваш",
+      "ва́ша",
+      "ва́ши"
+     ],
+     "why": "окно́ ends in ‑о → it-word → ва́ше.",
+     "en": "Where is your window?"
+    },
+    {
+     "q": "— Где кни́га? — Вот ___.",
+     "a": "она́",
+     "opts": [
+      "он",
+      "оно́",
+      "они́"
+     ],
+     "why": "кни́га is a she-word → она́.",
+     "en": "Where's the book? Here it is."
+    },
+    {
+     "q": "— Где слова́рь? — Вот ___.",
+     "a": "он",
+     "opts": [
+      "она́",
+      "оно́",
+      "они́"
+     ],
+     "why": "слова́рь is a he-word (memorize the ‑ь words).",
+     "en": "Where's the dictionary? Here it is."
+    },
+    {
+     "q": "Э́то ___ рюкза́к. (her)",
+     "a": "её",
+     "opts": [
+      "ее́",
+      "его́ая",
+      "ей"
+     ],
+     "why": "его́ / её / их never change.",
+     "en": "This is her backpack."
+    },
+    {
+     "q": "У ___ есть маши́на. (I have)",
+     "a": "меня́",
+     "opts": [
+      "мне",
+      "я",
+      "мой"
+     ],
+     "why": "у меня́ есть = I have.",
+     "en": "I have a car."
+    },
+    {
+     "q": "У ___ есть компью́тер? (formal you)",
+     "a": "вас",
+     "opts": [
+      "вы",
+      "тебя́",
+      "ва́ше"
+     ],
+     "why": "у вас = you have (formal).",
+     "en": "Do you have a computer?"
+    },
+    {
+     "q": "___ э́то маши́на?",
+     "a": "Чья",
+     "opts": [
+      "Чей",
+      "Чьё",
+      "Чьи"
+     ],
+     "why": "маши́на is a she-word → чья.",
+     "en": "Whose car is this?"
+    },
+    {
+     "q": "___ э́то рюкза́к?",
+     "a": "Чей",
+     "opts": [
+      "Чья",
+      "Чьё",
+      "Чьи"
+     ],
+     "why": "рюкза́к is a he-word → чей.",
+     "en": "Whose backpack is this?"
+    },
+    {
+     "q": "___ э́то кни́ги?",
+     "a": "Чьи",
+     "opts": [
+      "Чей",
+      "Чья",
+      "Чьё"
+     ],
+     "why": "кни́ги is plural → чьи.",
+     "en": "Whose books are these?"
+    },
+    {
+     "q": "У меня́ ___ маши́на. (new)",
+     "a": "но́вая",
+     "opts": [
+      "но́вый",
+      "но́вое",
+      "но́вые"
+     ],
+     "why": "маши́на is a she-word → ‑ая.",
+     "en": "I have a new car."
+    },
+    {
+     "q": "У меня́ ___ рюкза́к. (black)",
+     "a": "чёрный",
+     "opts": [
+      "чёрная",
+      "чёрное",
+      "чёрные"
+     ],
+     "why": "рюкза́к is a he-word → ‑ый.",
+     "en": "I have a black backpack."
+    },
+    {
+     "q": "Э́то ___ пла́тье. (red)",
+     "a": "кра́сное",
+     "opts": [
+      "кра́сный",
+      "кра́сная",
+      "кра́сные"
+     ],
+     "why": "пла́тье is an it-word → ‑ое.",
+     "en": "This is a red dress."
+    },
+    {
+     "q": "Plural: кни́га → ___",
+     "a": "кни́ги",
+     "opts": [
+      "кни́гы",
+      "кни́га",
+      "кни́ге"
+     ],
+     "why": "7-letter rule: after г write и, not ы.",
+     "en": "books"
+    },
+    {
+     "q": "Plural: стол → ___",
+     "a": "столы́",
+     "opts": [
+      "столи́",
+      "стола́",
+      "сто́ле"
+     ],
+     "why": "he-word + ы.",
+     "en": "tables"
+    },
+    {
+     "q": "Plural: окно́ → ___",
+     "a": "о́кна",
+     "opts": [
+      "окны́",
+      "окни́",
+      "окно́в"
+     ],
+     "why": "‑о → ‑а.",
+     "en": "windows"
+    },
+    {
+     "q": "Plural: рюкза́к → ___",
+     "a": "рюкзаки́",
+     "opts": [
+      "рюкзакы́",
+      "рюкзака́",
+      "рюкза́ке"
+     ],
+     "why": "7-letter rule: after к write и.",
+     "en": "backpacks"
+    },
+    {
+     "q": "___ стол о́чень ста́рый. (this)",
+     "a": "Э́тот",
+     "opts": [
+      "Э́та",
+      "Э́то",
+      "Э́ти"
+     ],
+     "why": "стол is a he-word → э́тот.",
+     "en": "This table is very old."
+    },
+    {
+     "q": "Како́го ___ ва́ша маши́на?",
+     "a": "цве́та",
+     "opts": [
+      "цвет",
+      "цве́те",
+      "цве́ту"
+     ],
+     "why": "What color = Како́го цве́та (genitive).",
+     "en": "What color is your car?"
+    },
+    {
+     "q": "Я ___ по-англи́йски. (speak)",
+     "a": "говорю́",
+     "opts": [
+      "говори́т",
+      "говори́шь",
+      "говоря́т"
+     ],
+     "why": "я → говорю́ (И-type).",
+     "en": "I speak English."
+    },
+    {
+     "q": "Ты ___ ру́сский язы́к? (know)",
+     "a": "зна́ешь",
+     "opts": [
+      "зна́ю",
+      "зна́ет",
+      "зна́ете"
+     ],
+     "why": "ты → зна́ешь (Е-type).",
+     "en": "Do you know Russian?"
+    },
+    {
+     "q": "Они́ ___ по-ру́сски. (speak)",
+     "a": "говоря́т",
+     "opts": [
+      "говори́т",
+      "говорю́т",
+      "говори́м"
+     ],
+     "why": "они́ → говоря́т (И-type ends in ‑ят).",
+     "en": "They speak Russian."
+    },
+    {
+     "q": "Мы ___ по-испа́нски. (read)",
+     "a": "чита́ем",
+     "opts": [
+      "чита́ют",
+      "чита́ете",
+      "чита́ет"
+     ],
+     "why": "мы → чита́ем.",
+     "en": "We read Spanish."
+    },
+    {
+     "q": "Я говорю́ ___.",
+     "a": "по-ру́сски",
+     "opts": [
+      "ру́сский язы́к",
+      "ру́сский",
+      "ру́сском"
+     ],
+     "why": "With говори́ть use по-___.",
+     "en": "I speak Russian."
+    },
+    {
+     "q": "Я изуча́ю ___.",
+     "a": "ру́сский язы́к",
+     "opts": [
+      "по-ру́сски",
+      "ру́сски",
+      "ру́сском языке́"
+     ],
+     "why": "With изуча́ть use ___ язы́к.",
+     "en": "I study Russian."
+    },
+    {
+     "q": "Мои́ роди́тели ___ в Миссиси́пи. (live)",
+     "a": "живу́т",
+     "opts": [
+      "живёт",
+      "живём",
+      "живёте"
+     ],
+     "why": "они́ → живу́т.",
+     "en": "My parents live in Mississippi."
+    },
+    {
+     "q": "Моя́ ма́ма живёт в ___. (Москва́)",
+     "a": "Москве́",
+     "opts": [
+      "Москву́",
+      "Москва́",
+      "Москвы́"
+     ],
+     "why": "Where → prepositional ‑е.",
+     "en": "My mom lives in Moscow."
+    },
+    {
+     "q": "Мой брат живёт в ___. (Росси́я)",
+     "a": "Росси́и",
+     "opts": [
+      "Росси́е",
+      "Росси́ю",
+      "Росси́я"
+     ],
+     "why": "‑ия → ‑ии in prepositional.",
+     "en": "My brother lives in Russia."
+    },
+    {
+     "q": "Я ___ по национа́льности. (American guy)",
+     "a": "америка́нец",
+     "opts": [
+      "америка́нка",
+      "америка́нский",
+      "Аме́рика"
+     ],
+     "why": "Guy → америка́нец, girl → америка́нка.",
+     "en": "I am American."
+    },
+    {
+     "q": "На ___ языке́ вы говори́те до́ма?",
+     "a": "како́м",
+     "opts": [
+      "како́й",
+      "каки́х",
+      "како́го"
+     ],
+     "why": "на + prepositional: на како́м языке́.",
+     "en": "What language do you speak at home?"
+    },
+    {
+     "q": "Вы хорошо́ ___ по-ру́сски? (understand)",
+     "a": "понима́ете",
+     "opts": [
+      "понима́ешь",
+      "понима́ют",
+      "понима́ем"
+     ],
+     "why": "вы → понима́ете.",
+     "en": "Do you understand Russian well?"
+    },
+    {
+     "q": "Я ___ в университе́те. (go to school)",
+     "a": "учу́сь",
+     "opts": [
+      "изуча́ю",
+      "занима́юсь",
+      "учи́тся"
+     ],
+     "why": "Where you go to school → учи́ться.",
+     "en": "I go to the university."
+    },
+    {
+     "q": "Я ___ биоло́гию.",
+     "a": "изуча́ю",
+     "opts": [
+      "учу́сь",
+      "занима́юсь",
+      "изуча́ет"
+     ],
+     "why": "A subject → изуча́ть.",
+     "en": "I study biology."
+    },
+    {
+     "q": "Я обы́чно ___ в библиоте́ке. (do homework)",
+     "a": "занима́юсь",
+     "opts": [
+      "изуча́ю",
+      "учу́",
+      "занима́ется"
+     ],
+     "why": "Doing homework somewhere → занима́ться.",
+     "en": "I usually study in the library."
+    },
+    {
+     "q": "Я на ___ ку́рсе. (3rd)",
+     "a": "тре́тьем",
+     "opts": [
+      "тре́тий",
+      "тре́тьей",
+      "тре́тьего"
+     ],
+     "why": "на + prepositional: на тре́тьем ку́рсе.",
+     "en": "I am in my third year."
+    },
+    {
+     "q": "Я люблю́ ___. (му́зыка)",
+     "a": "му́зыку",
+     "opts": [
+      "му́зыка",
+      "му́зыке",
+      "му́зыки"
+     ],
+     "why": "Accusative: she-word ‑а → ‑у.",
+     "en": "I love music."
+    },
+    {
+     "q": "Я изуча́ю ___. (исто́рия)",
+     "a": "исто́рию",
+     "opts": [
+      "исто́рия",
+      "исто́рии",
+      "исто́рией"
+     ],
+     "why": "Accusative: ‑я → ‑ю.",
+     "en": "I study history."
+    },
+    {
+     "q": "Я изуча́ю ру́сск___ язы́к.",
+     "a": "ий",
+     "opts": [
+      "ую",
+      "ом",
+      "ого"
+     ],
+     "why": "He-words don't change in accusative: ру́сский язы́к.",
+     "en": "I study Russian."
+    },
+    {
+     "q": "Вчера́ я ___ кни́гу. (read; guy)",
+     "a": "чита́л",
+     "opts": [
+      "чита́ла",
+      "чита́ли",
+      "чита́ю"
+     ],
+     "why": "Past, guy → ‑л.",
+     "en": "Yesterday I read a book."
+    },
+    {
+     "q": "Вчера́ она́ ___ до́ма. (studied)",
+     "a": "занима́лась",
+     "opts": [
+      "занима́лся",
+      "занима́лись",
+      "занима́ется"
+     ],
+     "why": "Past, girl, ‑ся verb → занима́лась.",
+     "en": "Yesterday she studied at home."
+    },
+    {
+     "q": "Я изуча́ю ру́сский язы́к, ___ он интере́сный.",
+     "a": "потому́ что",
+     "opts": [
+      "почему́",
+      "что",
+      "но"
+     ],
+     "why": "because = потому́ что.",
+     "en": "I study Russian because it's interesting."
+    },
+    {
+     "q": "Я люблю́ пи́ццу. Мой брат ___ лю́бит пи́ццу.",
+     "a": "то́же",
+     "opts": [
+      "та́кже",
+      "и́ли",
+      "а"
+     ],
+     "why": "Two people, same thing → то́же.",
+     "en": "I love pizza. My brother loves pizza too."
+    },
+    {
+     "q": "Я иду́ на ___. (ле́кция)",
+     "a": "ле́кцию",
+     "opts": [
+      "ле́кции",
+      "ле́кция",
+      "ле́кцие"
+     ],
+     "why": "Going → accusative ‑ю.",
+     "en": "I'm going to the lecture."
+    },
+    {
+     "q": "Ма́ша изуча́ет хи́мию, ___ Ко́стя изуча́ет исто́рию.",
+     "a": "а",
+     "opts": [
+      "и",
+      "но",
+      "то́же"
+     ],
+     "why": "Two different people contrasted → а.",
+     "en": "Masha studies chemistry, and Kostya studies history."
+    },
+    {
+     "q": "Я ду́маю, ___ ру́сский язы́к тру́дный.",
+     "a": "что",
+     "opts": [
+      "потому́ что",
+      "как",
+      "где"
+     ],
+     "why": "I think that… = Я ду́маю, что…",
+     "en": "I think that Russian is hard."
+    },
+    {
+     "q": "Я ___ чита́ть. (love)",
+     "a": "люблю́",
+     "opts": [
+      "любю́",
+      "лю́бит",
+      "лю́бишь"
+     ],
+     "why": "я → люблю́ (extra л).",
+     "en": "I love to read."
+    },
+    {
+     "q": "У меня́ ру́сский язы́к ___ понеде́льник.",
+     "a": "в",
+     "opts": [
+      "во",
+      "на",
+      "—"
+     ],
+     "why": "On a day = в + accusative.",
+     "en": "I have Russian on Monday."
+    },
+    {
+     "q": "У меня́ ру́сский язы́к ___ вто́рник.",
+     "a": "во",
+     "opts": [
+      "в",
+      "на",
+      "о"
+     ],
+     "why": "в → во before вт: во вто́рник.",
+     "en": "I have Russian on Tuesday."
+    },
+    {
+     "q": "Я отдыха́ю в ___. (суббо́та)",
+     "a": "суббо́ту",
+     "opts": [
+      "суббо́та",
+      "суббо́те",
+      "суббо́ты"
+     ],
+     "why": "Days take accusative: ‑а → ‑у.",
+     "en": "I relax on Saturday."
+    },
+    {
+     "q": "Сейча́с три ___.",
+     "a": "часа́",
+     "opts": [
+      "час",
+      "часо́в",
+      "часы́"
+     ],
+     "why": "2–4 → часа́.",
+     "en": "It's three o'clock."
+    },
+    {
+     "q": "Я встаю́ в семь ___.",
+     "a": "часо́в",
+     "opts": [
+      "час",
+      "часа́",
+      "часы́"
+     ],
+     "why": "5–12 → часо́в.",
+     "en": "I get up at seven."
+    },
+    {
+     "q": "Ру́сский язы́к у меня́ в ___.",
+     "a": "час",
+     "opts": [
+      "оди́н час",
+      "часа́",
+      "часо́в"
+     ],
+     "why": "1 o'clock = just час.",
+     "en": "I have Russian at one o'clock."
+    },
+    {
+     "q": "Я обы́чно ___ в во́семь часо́в. (get up)",
+     "a": "встаю́",
+     "opts": [
+      "встава́ю",
+      "встаёт",
+      "встаёшь"
+     ],
+     "why": "встава́ть → я встаю́ (drop ва).",
+     "en": "I usually get up at eight."
+    },
+    {
+     "q": "Я ___ спать в двена́дцать часо́в.",
+     "a": "ложу́сь",
+     "opts": [
+      "ложи́тся",
+      "ложу́",
+      "ложи́шься"
+     ],
+     "why": "ложи́ться → я ложу́сь.",
+     "en": "I go to bed at twelve."
+    },
+    {
+     "q": "Сейча́с я ___ домо́й. (walking)",
+     "a": "иду́",
+     "opts": [
+      "хожу́",
+      "е́ду",
+      "е́зжу"
+     ],
+     "why": "Right now, on foot → идти́.",
+     "en": "Right now I'm going home."
+    },
+    {
+     "q": "Ка́ждый день я ___ на заня́тия. (on foot)",
+     "a": "хожу́",
+     "opts": [
+      "иду́",
+      "е́зжу",
+      "е́ду"
+     ],
+     "why": "Habit (ка́ждый день), on foot → ходи́ть.",
+     "en": "I go to class every day."
+    },
+    {
+     "q": "Вчера́ я ___ в Ме́мфис. (by car, round trip)",
+     "a": "е́здил",
+     "opts": [
+      "е́хал",
+      "ходи́л",
+      "шёл"
+     ],
+     "why": "Round trip in the past, by vehicle → е́здил.",
+     "en": "Yesterday I went to Memphis."
+    },
+    {
+     "q": "Обы́чно он ___ на рабо́ту на маши́не.",
+     "a": "е́здит",
+     "opts": [
+      "е́дет",
+      "хо́дит",
+      "идёт"
+     ],
+     "why": "Habit (обы́чно), by car → е́здит.",
+     "en": "He usually drives to work."
+    },
+    {
+     "q": "Сейча́с они́ ___ в Москву́ на по́езде.",
+     "a": "е́дут",
+     "opts": [
+      "е́здят",
+      "иду́т",
+      "хо́дят"
+     ],
+     "why": "Right now, by vehicle → е́хать.",
+     "en": "Right now they're going to Moscow by train."
+    },
+    {
+     "q": "— ___ ты идёшь? — В библиоте́ку.",
+     "a": "Куда́",
+     "opts": [
+      "Где",
+      "Когда́",
+      "Как"
+     ],
+     "why": "Going somewhere → куда́.",
+     "en": "Where are you going? To the library."
+    },
+    {
+     "q": "— ___ ты? — Я до́ма.",
+     "a": "Где",
+     "opts": [
+      "Куда́",
+      "Когда́",
+      "Чей"
+     ],
+     "why": "Being somewhere → где.",
+     "en": "Where are you? I'm at home."
+    },
+    {
+     "q": "Я иду́ ___. (home)",
+     "a": "домо́й",
+     "opts": [
+      "до́ма",
+      "дом",
+      "в до́ме"
+     ],
+     "why": "Going home → домо́й; at home → до́ма.",
+     "en": "I'm going home."
+    },
+    {
+     "q": "Я ___ занима́ться. (have to; guy)",
+     "a": "до́лжен",
+     "opts": [
+      "должна́",
+      "должны́",
+      "до́лжно"
+     ],
+     "why": "Guy → до́лжен.",
+     "en": "I have to study."
+    },
+    {
+     "q": "Она́ ___ в суббо́ту. (free)",
+     "a": "свобо́дна",
+     "opts": [
+      "свобо́ден",
+      "свобо́дны",
+      "свобо́дно"
+     ],
+     "why": "Girl → свобо́дна.",
+     "en": "She is free on Saturday."
+    },
+    {
+     "q": "Мы ___ пое́хать в Росси́ю. (want)",
+     "a": "хоти́м",
+     "opts": [
+      "хо́чем",
+      "хотя́т",
+      "хо́чет"
+     ],
+     "why": "мы → хоти́м (т in the plural).",
+     "en": "We want to go to Russia."
+    },
+    {
+     "q": "Я ___ не смотрю́ телеви́зор. (never)",
+     "a": "никогда́",
+     "opts": [
+      "всегда́",
+      "иногда́",
+      "ча́сто"
+     ],
+     "why": "never = никогда́ + не.",
+     "en": "I never watch TV."
+    },
+    {
+     "q": "Я хочу́ отдыха́ть, ___ я до́лжен рабо́тать.",
+     "a": "но",
+     "opts": [
+      "и",
+      "а",
+      "что"
+     ],
+     "why": "Same person, contrast → но.",
+     "en": "I want to relax, but I have to work."
+    },
+    {
+     "q": "Дава́й ___ в кино́ в суббо́ту!",
+     "a": "пойдём",
+     "opts": [
+      "идём",
+      "хо́дим",
+      "пошли́"
+     ],
+     "why": "Let's go = Дава́й пойдём.",
+     "en": "Let's go to the movies on Saturday!"
+    },
+    {
+     "q": "— Дава́й пойдём в теа́тр! — С ___!",
+     "a": "удово́льствием",
+     "opts": [
+      "удово́льствие",
+      "удово́льствия",
+      "спаси́бо"
+     ],
+     "why": "I'd love to = С удово́льствием!",
+     "en": "Let's go to the theater! I'd love to!"
+    },
+    {
+     "q": "На стене́ ___ фотогра́фии.",
+     "a": "вися́т",
+     "opts": [
+      "стоя́т",
+      "лежа́т",
+      "виси́т"
+     ],
+     "why": "On the wall, plural → вися́т.",
+     "en": "Photos hang on the wall."
+    },
+    {
+     "q": "На полу́ ___ ковёр.",
+     "a": "лежи́т",
+     "opts": [
+      "стои́т",
+      "виси́т",
+      "лежа́т"
+     ],
+     "why": "Lying flat → лежи́т.",
+     "en": "There's a rug on the floor."
+    },
+    {
+     "q": "В ко́мнате ___ крова́ть.",
+     "a": "стои́т",
+     "opts": [
+      "лежи́т",
+      "виси́т",
+      "стоя́т"
+     ],
+     "why": "Furniture standing → стои́т.",
+     "en": "There's a bed in the room."
+    },
+    {
+     "q": "Ма́ма сейча́с на ___. (ку́хня)",
+     "a": "ку́хне",
+     "opts": [
+      "ку́хню",
+      "ку́хни",
+      "ку́хня"
+     ],
+     "why": "на ку́хне (prepositional ‑е).",
+     "en": "Mom is in the kitchen now."
+    },
+    {
+     "q": "Ма́ма сейча́с в ___. (гости́ная)",
+     "a": "гости́ной",
+     "opts": [
+      "гости́не",
+      "гости́ную",
+      "гости́ном"
+     ],
+     "why": "гости́ная is an adjective → prepositional ‑ой.",
+     "en": "Mom is in the living room now."
+    },
+    {
+     "q": "У ___ есть маши́на. (брат)",
+     "a": "бра́та",
+     "opts": [
+      "бра́ту",
+      "бра́те",
+      "брат"
+     ],
+     "why": "у + genitive: he-word + ‑а.",
+     "en": "My brother has a car."
+    },
+    {
+     "q": "У ___ есть соба́ка. (сестра́)",
+     "a": "сестры́",
+     "opts": [
+      "сестре́",
+      "сестру́",
+      "сестра́"
+     ],
+     "why": "у + genitive: ‑а → ‑ы.",
+     "en": "My sister has a dog."
+    },
+    {
+     "q": "У меня́ нет ___. (маши́на)",
+     "a": "маши́ны",
+     "opts": [
+      "маши́на",
+      "маши́ну",
+      "маши́не"
+     ],
+     "why": "нет + genitive.",
+     "en": "I don't have a car."
+    },
+    {
+     "q": "У нас нет ___. (да́ча)",
+     "a": "да́чи",
+     "opts": [
+      "да́чы",
+      "да́ча",
+      "да́чу"
+     ],
+     "why": "нет + genitive; after ч write и.",
+     "en": "We don't have a dacha."
+    },
+    {
+     "q": "У меня́ нет ___. (ковёр)",
+     "a": "ковра́",
+     "opts": [
+      "ковёра",
+      "ковре́",
+      "ковёр"
+     ],
+     "why": "Fleeting ё: ковёр → ковра́.",
+     "en": "I don't have a rug."
+    },
+    {
+     "q": "— Па́па здесь? — Нет, ___ нет.",
+     "a": "его́",
+     "opts": [
+      "её",
+      "их",
+      "он"
+     ],
+     "why": "па́па is a guy → его́.",
+     "en": "Is Dad here? No, he's not."
+    },
+    {
+     "q": "— Ма́ма здесь? — Нет, ___ нет.",
+     "a": "её",
+     "opts": [
+      "его́",
+      "их",
+      "она́"
+     ],
+     "why": "Girl → её.",
+     "en": "Is Mom here? No, she's not."
+    },
+    {
+     "q": "— Ва́ши сосе́ди здесь? — Нет, ___ нет.",
+     "a": "их",
+     "opts": [
+      "его́",
+      "её",
+      "они́"
+     ],
+     "why": "Plural → их.",
+     "en": "Are your neighbors here? No, they're not."
+    },
+    {
+     "q": "Я из ___. (Москва́)",
+     "a": "Москвы́",
+     "opts": [
+      "Москве́",
+      "Москву́",
+      "Москва́"
+     ],
+     "why": "из + genitive: ‑а → ‑ы.",
+     "en": "I'm from Moscow."
+    },
+    {
+     "q": "Ка́тя из ___. (Ки́ев)",
+     "a": "Ки́ева",
+     "opts": [
+      "Ки́еве",
+      "Ки́ев",
+      "Ки́еву"
+     ],
+     "why": "из + genitive: he-word + ‑а.",
+     "en": "Katya is from Kyiv."
+    },
+    {
+     "q": "Э́то ко́мната ___. (мой оте́ц)",
+     "a": "моего́ отца́",
+     "opts": [
+      "мой оте́ц",
+      "моего́ оте́ца",
+      "мое́й отца́"
+     ],
+     "why": "Genitive: моего́ + отца́ (е drops).",
+     "en": "This is my dad's room."
+    },
+    {
+     "q": "Э́то кни́га ___. (но́вый студе́нт)",
+     "a": "но́вого студе́нта",
+     "opts": [
+      "но́вый студе́нт",
+      "но́вой студе́нта",
+      "но́вом студе́нте"
+     ],
+     "why": "Genitive: ‑ого + ‑а.",
+     "en": "This is the new student's book."
+    },
+    {
+     "q": "Э́то пла́тье ___. (моя́ ма́ма)",
+     "a": "мое́й ма́мы",
+     "opts": [
+      "моя́ ма́ма",
+      "моего́ ма́мы",
+      "мое́й ма́ме"
+     ],
+     "why": "Genitive she-word: ‑ей + ‑ы.",
+     "en": "This is my mom's dress."
+    },
+    {
+     "q": "У меня́ ___ сестра́. (one)",
+     "a": "одна́",
+     "opts": [
+      "оди́н",
+      "одно́",
+      "одни́"
+     ],
+     "why": "сестра́ is a she-word → одна́.",
+     "en": "I have one sister."
+    },
+    {
+     "q": "У меня́ ___ окно́. (one)",
+     "a": "одно́",
+     "opts": [
+      "оди́н",
+      "одна́",
+      "одни́"
+     ],
+     "why": "окно́ is an it-word → одно́.",
+     "en": "I have one window."
+    },
+    {
+     "q": "У меня́ два ___. (брат)",
+     "a": "бра́та",
+     "opts": [
+      "брат",
+      "бра́ты",
+      "бра́тов"
+     ],
+     "why": "2–4 + genitive singular.",
+     "en": "I have two brothers."
+    },
+    {
+     "q": "В до́ме ___ спа́льни. (two)",
+     "a": "две",
+     "opts": [
+      "два",
+      "дво́е",
+      "двух"
+     ],
+     "why": "спа́льня is a she-word → две.",
+     "en": "The house has two bedrooms."
+    },
+    {
+     "q": "В на́шем до́ме три ___. (эта́ж)",
+     "a": "этажа́",
+     "opts": [
+      "эта́ж",
+      "этажи́",
+      "этаже́й"
+     ],
+     "why": "2–4 + genitive singular: he-word + ‑а.",
+     "en": "Our house has three floors."
+    },
+    {
+     "q": "На столе́ четы́ре ___. (газе́та)",
+     "a": "газе́ты",
+     "opts": [
+      "газе́та",
+      "газе́т",
+      "газе́ту"
+     ],
+     "why": "2–4 + genitive singular: ‑а → ‑ы.",
+     "en": "There are four newspapers on the table."
+    },
+    {
+     "q": "Я ___ пое́хать на да́чу, но я до́лжен занима́ться.",
+     "a": "хочу́",
+     "opts": [
+      "хо́чет",
+      "хоти́м",
+      "хо́чешь"
+     ],
+     "why": "я → хочу́.",
+     "en": "I want to go to the dacha, but I have to study."
+    },
+    {
+     "q": "Translate: My name is Reid. I'm American.",
+     "a": "Меня́ зову́т Рид. Я америка́нец.",
+     "opts": [
+      "Меня́ зову́т Рид. Я америка́нка.",
+      "Мой зову́т Рид. Я америка́нец.",
+      "Меня́ зову́т Рид. Я америка́нский."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "My name is Reid. I'm American."
+    },
+    {
+     "q": "Translate: I'm in my third year.",
+     "a": "Я на тре́тьем ку́рсе.",
+     "opts": [
+      "Я на тре́тий курс.",
+      "Я в тре́тьем ку́рсе.",
+      "Я тре́тий курс."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I'm in my third year."
+    },
+    {
+     "q": "Translate: I study biology and Russian.",
+     "a": "Я изуча́ю биоло́гию и ру́сский язы́к.",
+     "opts": [
+      "Я учу́сь биоло́гию и ру́сский язы́к.",
+      "Я изуча́ю биоло́гия и ру́сский язы́к.",
+      "Я изуча́ю биоло́гию и по-ру́сски."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I study biology and Russian."
+    },
+    {
+     "q": "Translate: I speak English and a little Russian.",
+     "a": "Я говорю́ по-англи́йски и немно́го по-ру́сски.",
+     "opts": [
+      "Я говорю́ англи́йский и немно́го ру́сский.",
+      "Я говори́т по-англи́йски и немно́го по-ру́сски.",
+      "Я говорю́ по-англи́йски и немно́го ру́сский язы́к."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I speak English and a little Russian."
+    },
+    {
+     "q": "Translate: I usually do homework at home.",
+     "a": "Я обы́чно занима́юсь до́ма.",
+     "opts": [
+      "Я обы́чно изуча́ю до́ма.",
+      "Я обы́чно занима́юсь домо́й.",
+      "Я обы́чно учу́сь домо́й."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I usually do homework at home."
+    },
+    {
+     "q": "Translate: I go to bed at twelve.",
+     "a": "Я ложу́сь спать в двена́дцать часо́в.",
+     "opts": [
+      "Я ложу́сь спать в двена́дцать часа́.",
+      "Я ложи́тся спать в двена́дцать часо́в.",
+      "Я ложу́сь спать на двена́дцать часо́в."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I go to bed at twelve."
+    },
+    {
+     "q": "Translate: Every day I drive to the university.",
+     "a": "Ка́ждый день я е́зжу в университе́т.",
+     "opts": [
+      "Ка́ждый день я е́ду в университе́т.",
+      "Ка́ждый день я хожу́ в университе́те.",
+      "Ка́ждый день я е́зжу в университе́те."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "Every day I drive to the university."
+    },
+    {
+     "q": "Translate: Yesterday I watched TV.",
+     "a": "Вчера́ я смотре́л телеви́зор.",
+     "opts": [
+      "Вчера́ я смотре́ла телеви́зор.",
+      "Вчера́ я смотрю́ телеви́зор.",
+      "Вчера́ я смотре́ли телеви́зор."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "Yesterday I watched TV."
+    },
+    {
+     "q": "Translate: I have to study, but I want to relax.",
+     "a": "Я до́лжен занима́ться, но я хочу́ отдыха́ть.",
+     "opts": [
+      "Я должна́ занима́ться, но я хо́чет отдыха́ть.",
+      "Я до́лжен занима́юсь, но я хочу́ отдыха́ю.",
+      "Я до́лжен занима́ться, а я хоти́м отдыха́ть."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I have to study, but I want to relax."
+    },
+    {
+     "q": "Translate: Photos hang on the wall.",
+     "a": "На стене́ вися́т фотогра́фии.",
+     "opts": [
+      "На стене́ стоя́т фотогра́фии.",
+      "На стену́ вися́т фотогра́фии.",
+      "На стене́ лежа́т фотогра́фии."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "Photos hang on the wall."
+    },
+    {
+     "q": "Translate: I have a car. I don't have a dacha.",
+     "a": "У меня́ есть маши́на. У меня́ нет да́чи.",
+     "opts": [
+      "У меня́ есть маши́ны. У меня́ нет да́ча.",
+      "Я име́ю маши́на. Я не име́ю да́чи.",
+      "У меня́ есть маши́на. У меня́ нет да́ча."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I have a car. I don't have a dacha."
+    },
+    {
+     "q": "Translate: This is my dad's car.",
+     "a": "Э́то маши́на моего́ отца́.",
+     "opts": [
+      "Э́то мой оте́ц маши́на.",
+      "Э́то маши́на мой оте́ц.",
+      "Э́то маши́на моего́ оте́ца."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "This is my dad's car."
+    },
+    {
+     "q": "Translate: I'm from Mississippi.",
+     "a": "Я из Миссиси́пи.",
+     "opts": [
+      "Я в Миссиси́пи.",
+      "Я из Миссиси́пие.",
+      "Я на Миссиси́пи."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I'm from Mississippi."
+    },
+    {
+     "q": "Translate: I'm free on Sunday.",
+     "a": "Я свобо́ден в воскресе́нье.",
+     "opts": [
+      "Я свобо́дна в воскресе́нье.",
+      "Я свобо́ден на воскресе́нье.",
+      "Я свобо́ден воскресе́нье."
+     ],
+     "why": "Full-sentence check from the Chapters 1–6 review.",
+     "en": "I'm free on Sunday."
+    },
+    {
+     "q": "Oral exam, say in Russian: What is your name?",
+     "a": "Как вас зову́т?",
+     "opts": [
+      "Как вы зову́т?",
+      "Как ваш зову́т?",
+      "Что вас зову́т?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What is your name?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Where do you live?",
+     "a": "Где вы живёте?",
+     "opts": [
+      "Куда́ вы живёте?",
+      "Где вы живу́т?",
+      "Где вы живёшь?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Where do you live?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Do you study or work?",
+     "a": "Вы у́читесь и́ли рабо́таете?",
+     "opts": [
+      "Вы изуча́ете и́ли рабо́таете?",
+      "Вы у́читесь и рабо́таете?",
+      "Вы у́чишься и́ли рабо́таешь?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Do you study or work?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What year are you in?",
+     "a": "На како́м вы ку́рсе?",
+     "opts": [
+      "Како́й вы курс?",
+      "На како́й вы курс?",
+      "В како́м вы ку́рсе?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What year are you in?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What is your major?",
+     "a": "Кака́я у вас специа́льность?",
+     "opts": [
+      "Како́й у вас специа́льность?",
+      "Кака́я вы специа́льность?",
+      "Что у вас специа́льность?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What is your major?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What languages do you speak?",
+     "a": "На каки́х языка́х вы говори́те?",
+     "opts": [
+      "Каки́е языки́ вы говори́те?",
+      "На како́м языки́ вы говори́те?",
+      "Каки́х языка́х вы говори́те?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What languages do you speak?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Why do you study Russian?",
+     "a": "Почему́ вы изуча́ете ру́сский язы́к?",
+     "opts": [
+      "Почему́ вы у́читесь ру́сский язы́к?",
+      "Потому́ что вы изуча́ете ру́сский язы́к?",
+      "Почему́ вы изуча́ете по-ру́сски?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Why do you study Russian?"
+    },
+    {
+     "q": "Oral exam, say in Russian: On what days do you have lectures?",
+     "a": "В каки́е дни у вас ле́кции?",
+     "opts": [
+      "На каки́е дни у вас ле́кции?",
+      "В каки́х днях у вас ле́кции?",
+      "Каки́е дни у вас ле́кция?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "On what days do you have lectures?"
+    },
+    {
+     "q": "Oral exam, say in Russian: When do you get up?",
+     "a": "Во ско́лько вы встаёте?",
+     "opts": [
+      "Во ско́лько вы встава́ете?",
+      "Ско́лько вы встаёте?",
+      "Во ско́лько вы встаёшь?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "When do you get up?"
+    },
+    {
+     "q": "Oral exam, say in Russian: When do you go to bed?",
+     "a": "Во ско́лько вы ложи́тесь спать?",
+     "opts": [
+      "Во ско́лько вы ложи́те спать?",
+      "Во ско́лько вы ложу́сь спать?",
+      "Во ско́лько вы спать?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "When do you go to bed?"
+    },
+    {
+     "q": "Oral exam, say in Russian: How do you rest?",
+     "a": "Как вы отдыха́ете?",
+     "opts": [
+      "Где вы отдыха́ете?",
+      "Как вы отдыха́ешь?",
+      "Как вы отдыха́ть?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "How do you rest?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What do you like to do in the evening?",
+     "a": "Что вы лю́бите де́лать ве́чером?",
+     "opts": [
+      "Что вы лю́бите де́лаете ве́чером?",
+      "Что вы люблю́ де́лать ве́чером?",
+      "Что вы лю́бите де́лать ве́чер?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What do you like to do in the evening?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What is your favorite day of the week?",
+     "a": "Како́й ваш люби́мый день неде́ли?",
+     "opts": [
+      "Кака́я ваш люби́мый день неде́ли?",
+      "Како́й ваш люби́мый день неде́ля?",
+      "Како́й вы люби́мый день неде́ли?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What is your favorite day of the week?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Who is your favorite writer?",
+     "a": "Кто ваш люби́мый писа́тель?",
+     "opts": [
+      "Что ваш люби́мый писа́тель?",
+      "Кто ва́ша люби́мая писа́тель?",
+      "Кто вы люби́мый писа́тель?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Who is your favorite writer?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Do you have children?",
+     "a": "У вас есть де́ти?",
+     "opts": [
+      "Вы есть де́ти?",
+      "У вас есть дете́й?",
+      "У вы есть де́ти?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Do you have children?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Do you live in a house or in a dorm?",
+     "a": "Вы живёте в до́ме и́ли в общежи́тии?",
+     "opts": [
+      "Вы живёте в дом и́ли в общежи́тие?",
+      "Вы живёте до́ма и́ли общежи́тии?",
+      "Вы живёте в до́ме и́ли в общежи́тие?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Do you live in a house or in a dorm?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Do you like Russian films?",
+     "a": "Вы лю́бите ру́сские фи́льмы?",
+     "opts": [
+      "Вы лю́бите ру́сских фи́льмы?",
+      "Вы лю́бишь ру́сские фи́льмы?",
+      "Вы лю́бите по-ру́сски фи́льмы?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Do you like Russian films?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What color is your car?",
+     "a": "Како́го цве́та ва́ша маши́на?",
+     "opts": [
+      "Како́й цвет ва́ша маши́на?",
+      "Како́го цве́та ваш маши́на?",
+      "Како́го цве́та ва́ша маши́ны?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What color is your car?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Do you have a cat or a dog?",
+     "a": "У вас есть ко́шка и́ли соба́ка?",
+     "opts": [
+      "У вас есть ко́шки и́ли соба́ки?",
+      "Вы есть ко́шка и́ли соба́ка?",
+      "У вас нет ко́шка и́ли соба́ка?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Do you have a cat or a dog?"
+    },
+    {
+     "q": "Oral exam, say in Russian: Where do your parents live?",
+     "a": "Где живу́т ва́ши роди́тели?",
+     "opts": [
+      "Куда́ живу́т ва́ши роди́тели?",
+      "Где живёт ва́ши роди́тели?",
+      "Где живу́т ваш роди́тели?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "Where do your parents live?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What nationality are you?",
+     "a": "Кто вы по национа́льности?",
+     "opts": [
+      "Что вы по национа́льности?",
+      "Како́й вы национа́льность?",
+      "Кто вы национа́льность?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What nationality are you?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What is your last name?",
+     "a": "Как ва́ша фами́лия?",
+     "opts": [
+      "Как ваш фами́лия?",
+      "Кака́я вас фами́лия?",
+      "Как вас фами́лия?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What is your last name?"
+    },
+    {
+     "q": "Oral exam, say in Russian: What color is your backpack?",
+     "a": "Како́го цве́та ваш рюкза́к?",
+     "opts": [
+      "Како́го цве́та ва́ша рюкза́к?",
+      "Како́й цвет ваш рюкза́к?",
+      "Како́го цве́та ваш рюкзака́?"
+     ],
+     "why": "Oral exam Part 2: translate the question at sight.",
+     "en": "What color is your backpack?"
+    }
+   ]
   }
  ],
  "verbs": [
@@ -5714,6 +7568,86 @@
     "нет пи́сьменного стола́",
     "нет плиты́",
     "нет ковра́"
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "Oral exam · Part 1 (Ch. 1–3)",
+   "items": [
+    "Как вас зову́т?",
+    "Как зову́т ва́шу ма́му?",
+    "Как зову́т ва́шего па́пу?",
+    "Где вы живёте?",
+    "Где живу́т ва́ши ма́ма и па́па?",
+    "У вас есть сестра́? У вас есть брат?",
+    "Где живёт ваш брат?",
+    "Где вы у́читесь?",
+    "Кака́я у вас маши́на?",
+    "Како́й у вас рюкза́к?",
+    "Что у вас в рюкзаке́?",
+    "Каки́е языки́ вы зна́ете?",
+    "Како́й язы́к вы изуча́ете?",
+    "На како́м языке́ вы говори́те до́ма?",
+    "На како́м языке́ говоря́т ва́ши роди́тели?",
+    "На како́м языке́ вы хорошо́ пи́шете и чита́ете?",
+    "Вы хорошо́ понима́ете по-ру́сски?"
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "Oral exam · Ch. 4 Университет",
+   "items": [
+    "Ваш университе́т большо́й и́ли ма́ленький?",
+    "Почему́ вы у́читесь в э́том университе́те?",
+    "На како́м вы ку́рсе?",
+    "Что вы изуча́ете?",
+    "Кака́я у вас специа́льность?",
+    "Почему́ вы изуча́ете ру́сский язы́к?",
+    "Вы ду́маете, что ру́сский язы́к тру́дный?",
+    "На каки́х языка́х вы говори́те?",
+    "Како́й иностра́нный язы́к вы изуча́ли в шко́ле?",
+    "Где вы обы́чно занима́етесь?",
+    "Кто вы по национа́льности?",
+    "Кто по национа́льности ва́ша ба́бушка?"
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "Oral exam · Ch. 5 Распорядок дня",
+   "items": [
+    "Како́й сего́дня день?",
+    "В каки́е дни у вас ру́сский язы́к?",
+    "В каки́е дни вы не у́читесь?",
+    "Ско́лько сейча́с вре́мени?",
+    "Во ско́лько у вас ру́сский язы́к?",
+    "Во ско́лько вы обы́чно встаёте?",
+    "Что вы обы́чно де́лаете у́тром?",
+    "Во ско́лько вы за́втракаете?",
+    "Что вы де́лаете днём?",
+    "Во ско́лько вы обе́даете?",
+    "Что вы обы́чно де́лаете ве́чером?",
+    "Во ско́лько вы у́жинаете?",
+    "Во ско́лько вы ложи́тесь спать?"
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "Oral exam · Ch. 6 Дом",
+   "items": [
+    "Вы живёте в до́ме, кварти́ре и́ли общежи́тии?",
+    "Где живу́т ва́ши роди́тели?",
+    "У них большо́й дом?",
+    "Ско́лько ко́мнат в до́ме?",
+    "Каки́е э́то ко́мнаты?",
+    "Кака́я ко́мната са́мая больша́я?",
+    "Кака́я ме́бель в ва́шей ко́мнате?",
+    "Что виси́т на стене́ в ва́шей ко́мнате?",
+    "Что лежи́т на полу́?",
+    "Како́го цве́та ковёр в ва́шей ко́мнате?",
+    "У вас в гости́ной есть дива́н?",
+    "Како́го цве́та ва́ша маши́на?",
+    "У вас в гости́ной есть кре́сло?",
+    "У вас есть да́ча?"
    ]
   }
  ]

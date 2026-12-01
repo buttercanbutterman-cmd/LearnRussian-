@@ -336,6 +336,7 @@ function streak() {
 const units = () => C.units;
 const selUnits = () => (S.units && S.units.length ? S.units : [C.currentUnit]);
 const unitById = id => C.units.find(u => u.id === id);
+const unitLabel = id => { const u = unitById(id); return u && u.short ? u.short : id === 0 ? 'Алфави́т' : 'Уро́к ' + id; };
 function vocabPool(ids = selUnits()) {
   const out = [];
   ids.forEach(id => { const u = unitById(id); if (u) u.vocab.forEach(([ru, en]) => out.push({ id: id + ':' + ru, ru, en, unit: id })); });
@@ -541,7 +542,7 @@ VIEWS.home = () => {
     </div>
   </section>
   <div class="chips scroll" id="units" role="group" aria-label="Units to practice">
-    ${units().map(u => `<button class="chip ${selUnits().includes(u.id) ? 'on' : ''}" data-u="${u.id}" aria-pressed="${selUnits().includes(u.id)}">${u.id === 0 ? 'Алфави́т' : 'Уро́к ' + u.id}</button>`).join('')}
+    ${units().map(u => `<button class="chip ${selUnits().includes(u.id) ? 'on' : ''}" data-u="${u.id}" aria-pressed="${selUnits().includes(u.id)}">${unitLabel(u.id)}</button>`).join('')}
     <button class="chip" data-u="all">All units</button>
   </div>
   <button class="calltile" data-go="call"><span class="ph">${MI.phone}</span><span><b>Call А́ня</b><small>Talk out loud in Russian, she talks back</small></span><span class="go">${MI.chev}</span></button>
@@ -620,7 +621,7 @@ function questionHTML(item, { typing, idx, total, title, showOpts }) {
     <div class="progress"><i style="width:${(idx / total) * 100}%"></i></div>
     ${typing && S.settings.kbTip ? `<div class="banner"><div>⌨️ Add the Russian keyboard once: <b>Settings → General → Keyboard → Keyboards → Add New Keyboard → Russian</b>. Tap 🌐 to switch.</div><button class="x" id="kbx" aria-label="Dismiss">×</button></div>` : ''}
     <div class="card">
-      <div class="qtop">${item.unit != null ? `<span class="pill" lang="ru">Уро́к ${item.unit}</span>` : '<span class="pill">Practice</span>'}<span class="hint">${idx + 1} of ${total}</span></div>
+      <div class="qtop">${item.unit != null ? `<span class="pill" lang="ru">${unitLabel(item.unit)}</span>` : '<span class="pill">Practice</span>'}<span class="hint">${idx + 1} of ${total}</span></div>
       <div class="q" lang="ru">${q}</div>
       ${typing && !showOpts
         ? `<input class="ans" id="ans" lang="ru" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type in Russian…" enterkeyhint="done">
@@ -706,7 +707,7 @@ VIEWS.test = (arg) => {
       <div style="height:10px"></div>
       <button class="mode wide" data-go="test" data-arg="final"><div><span class="ru">Экза́мен</span><br><b>Final review (all units)</b><br><small>Mixed questions from Units 0–${C.currentUnit}</small></div></button>
       <div style="height:10px"></div>
-      <button class="mode wide" data-go="test" data-arg="sel"><div><span class="ru">Мой вы́бор</span><br><b>My selected units</b><br><small>${selUnits().map(u => 'Уро́к ' + u).join(', ')}</small></div></button>
+      <button class="mode wide" data-go="test" data-arg="sel"><div><span class="ru">Мой вы́бор</span><br><b>My selected units</b><br><small>${selUnits().map(unitLabel).join(', ')}</small></div></button>
       <div class="toggle card" style="margin-top:14px;padding:4px 16px"><span>Type answers (like the real test)</span><input type="checkbox" class="switch" id="typ" ${S.settings.typing ? 'checked' : ''}></div>`;
     app.querySelector('#typ').onchange = e => { S.settings.typing = e.target.checked; save(); };
     return;
@@ -858,7 +859,7 @@ VIEWS.notes = () => {
   const ids = selUnits();
   const verbs = C.verbs.filter(v => ids.some(id => id >= v.unit));
   const P = ['я', 'ты', 'он/она́', 'мы', 'вы', 'они́'];
-  app.innerHTML = `${topbar('Шпарга́лка')}<p class="sub">Showing ${ids.map(i => i === 0 ? 'Алфави́т' : 'Уро́к ' + i).join(', ')}. Change units on the home screen.</p>
+  app.innerHTML = `${topbar('Шпарга́лка')}<p class="sub">Showing ${ids.map(unitLabel).join(', ')}. Change units on the home screen.</p>
     ${ids.map(id => { const u = unitById(id); return `<h2>${esc(u.title)}</h2>${u.grammar.map(g => `<div class="note"><h3>${esc(g.t)}</h3><p>${g.b}</p></div>`).join('')}`; }).join('')}
     <h2>Verb tables</h2>
     ${verbs.map(v => `<details><summary lang="ru">${esc(v.inf)} <span class="muted" style="font-weight:400">— ${esc(v.en)}</span></summary>
@@ -874,6 +875,7 @@ VIEWS.tutor = () => {
   const key = getKey();
   const starters = [
     ['Quiz me', `Quiz me on Unit ${C.currentUnit}. One question at a time.`],
+    ['Oral exam practice', 'Be my oral exam examiner for RUSS 111 (Chapters 1–6). Ask me the oral exam questions in Russian, one at a time, using вы: name, family, where I live and study, car and backpack, languages, university, year and major, daily schedule and times, my house, rooms, furniture and colors. After each answer, correct my Russian briefly, then ask the next question.'],
     ['Talk about my day', 'Let\'s have a simple conversation in Russian about my daily routine. Ask me the first question.'],
     ['Где vs куда́', 'Explain где vs куда́ with one simple example each, then give me one to try.'],
     ['Check my sentence', 'I will write a Russian sentence. Check it.'],
@@ -929,6 +931,7 @@ const SCEN = [
   { id: 'meet', t: 'Meeting someone', ru: 'Знако́мство', d: 'Names, where you live, nationality, languages.', p: 'You just met the student at a party in Moscow. Ask their name, where they live and study, their nationality, and what languages they speak, read and understand.' },
   { id: 'uni', t: 'At university', ru: 'Университе́т', d: 'Your year, major, classes, likes and dislikes.', p: 'Talk about university: where they study, what year (курс), their major (специа́льность), what they study (изуча́ть), where they do homework (занима́ться), which subjects they like or dislike and why (потому́ что).' },
   { id: 'home', t: 'Where I live', ru: 'Где я живу́?', d: 'Your room, furniture, colors. У меня́ есть / нет.', p: 'You are curious about where the student lives. Ask whether they live in a house, apartment or dorm (дом, кварти́ра, общежи́тие), what rooms there are, what furniture is in their room and where it is (стои́т, виси́т, лежи́т, сле́ва, спра́ва, на стене́, на полу́), what color things are (Како́го цве́та…?), and whether they have things like a car, a dog, a cat, a TV or a desk, so they must answer with у меня́ есть + nominative or у меня́ нет + genitive. Also ask where they want to live (хоте́ть).' },
+  { id: 'exam', t: 'Oral exam practice', ru: 'У́стный экза́мен', d: 'Аня asks the real oral exam questions, Ch. 1–6.', p: 'You are the examiner in a first-semester oral exam (RUSS 111, Golosa Book 1, Chapters 1–6). Use вы. Ask exactly one exam question per turn, in roughly this order, and move on after each answer: Как вас зову́т? Как зову́т ва́шу ма́му / ва́шего па́пу? Где вы живёте? Где живу́т ва́ши роди́тели? У вас есть брат и́ли сестра́? Где вы у́читесь? Кака́я у вас маши́на? Како́го цве́та? Что у вас в рюкзаке́? Каки́е языки́ вы зна́ете? На како́м вы ку́рсе? Что вы изуча́ете? Кака́я у вас специа́льность? Почему́ вы изуча́ете ру́сский язы́к? Кто вы по национа́льности? Како́й сего́дня день? В каки́е дни у вас ру́сский язы́к? Во ско́лько вы встаёте / за́втракаете / обе́даете / у́жинаете / ложи́тесь спать? Что вы де́лаете у́тром / днём / ве́чером? Вы живёте в до́ме, кварти́ре и́ли общежи́тии? Ско́лько ко́мнат в до́ме? Кака́я ме́бель в ва́шей ко́мнате? Что виси́т на стене́? Что лежи́т на полу́? Како́го цве́та ковёр / дива́н? У вас есть да́ча? Keep a calm examiner tone, encourage full-sentence answers.' },
   { id: 'go', t: 'Where are you going?', ru: 'Куда́ ты идёшь?', d: 'идти́/ходи́ть, е́хать/е́здить, где/куда́.', p: 'You bump into the student on campus. Ask where they are going right now, where they usually go on weekends, how often they go to the library, store or pool, and whether they go home by car. Practice идти/ходить, ехать/ездить and где/куда.' }
 ];
 function callSystem(sc) {
