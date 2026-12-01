@@ -96,6 +96,15 @@ h2{font-size:18px;margin:22px 0 10px;letter-spacing:-.01em}
 .calltile small{display:block;font-size:13.5px;opacity:.88}
 .calltile .go{margin-left:auto;opacity:.8}
 .calltile .go svg{width:20px;height:20px}
+.readtile{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px 16px;margin:0 0 12px;box-shadow:var(--shadow);color:var(--ink)}
+.readtile .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);flex:none}
+.readtile .ic svg{width:21px;height:21px}
+.readtile b{display:block;font-size:17px}
+.readtile small{display:block;font-size:13.5px;color:var(--muted)}
+.readtile .go{margin-left:auto;color:var(--muted)}
+.readtile .go svg{width:20px;height:20px}
+.story{font-size:18.5px;line-height:1.6;white-space:pre-line;margin:0}
+.story-en{font-size:15px;line-height:1.5;color:var(--muted);white-space:pre-line;margin:12px 0 0}
 
 /* mode tiles */
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -546,6 +555,7 @@ VIEWS.home = () => {
     <button class="chip" data-u="all">All units</button>
   </div>
   <button class="calltile" data-go="call"><span class="ph">${MI.phone}</span><span><b>Call А́ня</b><small>Talk out loud in Russian, she talks back</small></span><span class="go">${MI.chev}</span></button>
+  ${(C.readings || []).length ? `<button class="readtile" data-go="read"><span class="ic">${MI.notes}</span><span><b>Read a story</b><small lang="ru">Чте́ние · midterm-style questions</small></span><span class="go">${MI.chev}</span></button>` : ''}
   <div class="grid">
     ${tiles.map(([g, en, ru, sm, badge]) => `<button class="mode" data-go="${g}">${badge ? `<span class="badge">${badge} due</span>` : ''}<span class="ic">${MI[g]}</span><b>${en}</b><span class="ru" lang="ru">${ru}</span><small>${sm}</small></button>`).join('')}
   </div>
@@ -772,6 +782,51 @@ VIEWS.listen = () => {
     };
   }
   function done() { app.innerHTML = `${topbar('Слу́шать')}<div class="card center"><div class="score">${right}/${items.length}</div><p class="muted">Tip: play it, say it back out loud, then answer. Shadowing trains your ear faster.</p><button class="btn block" data-go="listen">Again</button></div>`; }
+  draw();
+};
+
+/* ----- Reading: a story, then midterm-style questions ----- */
+VIEWS.read = (arg) => {
+  const R = C.readings || [];
+  if (arg == null || !R[+arg]) {
+    app.innerHTML = `${topbar('Чте́ние')}<h1>Read a story</h1><p class="sub">Like the story part of the midterm: read it (or listen), then answer questions about it in Russian.</p>
+      ${R.map((r, i) => { const best = (S.readBest || {})[i]; return `<button class="mode wide" data-go="read" data-arg="${i}" style="margin-bottom:10px"><div><span class="ru" lang="ru">${esc(r.title)}</span><br><b>${esc(r.en)}</b><br><small>${r.qs.length} questions${best != null ? ` · best ${best}/${r.qs.length}` : ''}</small></div></button>`; }).join('')}`;
+    return;
+  }
+  const r = R[+arg]; let idx = -1, right = 0, showEn = false;
+  const storyBox = () => `<div class="card"><p class="story" lang="ru">${esc(r.text)}</p>${showEn ? `<p class="story-en">${esc(r.textEn)}</p>` : ''}
+    <div class="row" style="margin-top:12px"><button class="btn ghost" id="play">${ICON.spk} Listen</button><button class="btn ghost" id="en">${showEn ? 'Hide' : 'Show'} English</button></div></div>`;
+  function bindStory() {
+    app.querySelector('#play').onclick = () => TTS.say(r.text.replace(/\n/g, ' '));
+    app.querySelector('#en').onclick = () => { showEn = !showEn; draw(); };
+  }
+  function draw() {
+    if (idx < 0) {
+      app.innerHTML = `${topbar('Чте́ние', { backTo: 'read' })}<h2 lang="ru">${esc(r.title)}</h2>${storyBox()}<button class="btn block" id="start">Answer the questions (${r.qs.length})</button>`;
+      bindStory(); app.querySelector('#start').onclick = () => { idx = 0; showEn = false; draw(); }; return;
+    }
+    const q = r.qs[idx];
+    app.innerHTML = `${topbar('Чте́ние', { backTo: 'read' })}<div class="progress"><i style="width:${idx / r.qs.length * 100}%"></i></div>
+      <details class="card" style="padding:12px 16px"><summary><b>Look back at the story</b></summary><p class="story" lang="ru" style="margin-top:10px">${esc(r.text)}</p></details>
+      <div class="card"><div class="qtop"><span class="pill" lang="ru">${esc(r.title)}</span><span class="hint">${idx + 1} of ${r.qs.length}</span></div>
+      <div class="q" lang="ru">${esc(q.q)} <button class="linkbtn" data-say="${esc(q.q)}" aria-label="Hear the question">🔊</button></div>
+      <div class="opts" id="opts">${shuffle([q.a].concat(q.opts)).map(o => `<button class="opt" data-o="${esc(o)}" lang="ru">${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
+    app.querySelector('#opts').onclick = e => {
+      const b = e.target.closest('[data-o]'); if (!b || b.disabled) return;
+      const ok = b.dataset.o === q.a; if (ok) right++; logActivity('read', ok); save();
+      app.querySelectorAll('.opt').forEach(o => { o.disabled = true; if (o.dataset.o === q.a) o.classList.add('right'); else if (o === b) o.classList.add('wrong'); });
+      app.querySelector('#fb').innerHTML = `<div class="fb ${ok ? 'good' : 'bad'}" role="status"><div class="head"><span class="dot" aria-hidden="true">${ok ? '✓' : '✕'}</span>${ok ? pick(['Right!', 'Nice!', 'Отли́чно!']) : 'Not quite'}</div>
+        <div class="ansline">Answer: <b class="ru" lang="ru">${esc(q.a)}</b> <button class="linkbtn" data-say="${esc(q.a)}">🔊</button></div><div class="en">${esc(q.en)}</div></div>
+        <button class="btn block" id="next">${idx + 1 < r.qs.length ? 'Next' : 'Finish'}</button>`;
+      app.querySelector('#next').onclick = () => { idx++; idx < r.qs.length ? draw() : finish(); };
+    };
+  }
+  function finish() {
+    S.readBest = S.readBest || {}; S.readBest[+arg] = Math.max(S.readBest[+arg] || 0, right); save();
+    const nextI = (+arg + 1) % R.length;
+    app.innerHTML = `${topbar('Чте́ние', { backTo: 'read' })}<div class="card center">${ring(Math.round(right / r.qs.length * 100), right + '/' + r.qs.length)}<p class="muted">Try answering each question out loud in a full sentence too. That's what the oral exam wants.</p>
+      <button class="btn block" data-go="read" data-arg="${arg}">Read it again</button><div style="height:8px"></div><button class="btn block ghost" data-go="read" data-arg="${nextI}">Next story</button></div>`; animateRings();
+  }
   draw();
 };
 

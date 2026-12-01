@@ -4907,8 +4907,1568 @@
    "en": "Chapters 1–6 review & oral exam",
    "vocab": [
     [
+     "здра́вствуйте",
+     "hello (formal)"
+    ],
+    [
+     "приве́т",
+     "hi (informal)"
+    ],
+    [
+     "до свида́ния",
+     "goodbye (formal)"
+    ],
+    [
+     "пока́",
+     "bye (informal)"
+    ],
+    [
+     "Как дела́?",
+     "How are you?"
+    ],
+    [
+     "хорошо́",
+     "good, well"
+    ],
+    [
+     "отли́чно",
+     "excellent"
+    ],
+    [
+     "норма́льно",
+     "OK, fine"
+    ],
+    [
+     "так себе́",
+     "so-so"
+    ],
+    [
+     "пло́хо",
+     "bad, badly"
+    ],
+    [
+     "спаси́бо",
+     "thank you"
+    ],
+    [
+     "до́брое у́тро",
+     "good morning"
+    ],
+    [
+     "до́брый день",
+     "good afternoon"
+    ],
+    [
+     "до́брый ве́чер",
+     "good evening"
+    ],
+    [
+     "Кто э́то?",
+     "Who is this?"
+    ],
+    [
+     "Что э́то?",
+     "What is this?"
+    ],
+    [
+     "Э́то кот.",
+     "This is a cat."
+    ],
+    [
+     "да",
+     "yes"
+    ],
+    [
+     "нет",
+     "no"
+    ],
+    [
+     "я зна́ю",
+     "I know"
+    ],
+    [
+     "Меня́ зову́т…",
+     "My name is…"
+    ],
+    [
+     "Как тебя́ зову́т?",
+     "What's your name? (informal)"
+    ],
+    [
      "Как вас зову́т?",
-     "What is your name?"
+     "What's your name? (formal)"
+    ],
+    [
+     "О́чень прия́тно!",
+     "Nice to meet you!"
+    ],
+    [
+     "фами́лия",
+     "last name"
+    ],
+    [
+     "и́мя",
+     "first name"
+    ],
+    [
+     "о́тчество",
+     "patronymic"
+    ],
+    [
+     "я",
+     "I"
+    ],
+    [
+     "ты",
+     "you (informal, one person)"
+    ],
+    [
+     "вы",
+     "you (formal or plural)"
+    ],
+    [
+     "он",
+     "he"
+    ],
+    [
+     "она́",
+     "she"
+    ],
+    [
+     "мы",
+     "we"
+    ],
+    [
+     "они́",
+     "they"
+    ],
+    [
+     "студе́нт",
+     "student (male)"
+    ],
+    [
+     "студе́нтка",
+     "student (female)"
+    ],
+    [
+     "профе́ссор",
+     "professor"
+    ],
+    [
+     "америка́нец",
+     "American (male)"
+    ],
+    [
+     "америка́нка",
+     "American (female)"
+    ],
+    [
+     "ру́сский",
+     "Russian (male)"
+    ],
+    [
+     "ру́сская",
+     "Russian (female)"
+    ],
+    [
+     "кана́дец",
+     "Canadian (male)"
+    ],
+    [
+     "кана́дка",
+     "Canadian (female)"
+    ],
+    [
+     "ма́ма",
+     "mom"
+    ],
+    [
+     "па́па",
+     "dad"
+    ],
+    [
+     "брат",
+     "brother"
+    ],
+    [
+     "сестра́",
+     "sister"
+    ],
+    [
+     "друг",
+     "friend (male)"
+    ],
+    [
+     "подру́га",
+     "friend (female)"
+    ],
+    [
+     "муж",
+     "husband"
+    ],
+    [
+     "жена́",
+     "wife"
+    ],
+    [
+     "па́рень",
+     "boyfriend"
+    ],
+    [
+     "де́вушка",
+     "girlfriend"
+    ],
+    [
+     "роди́тели",
+     "parents"
+    ],
+    [
+     "мой / моя́ / моё / мои́",
+     "my (m / f / n / pl)"
+    ],
+    [
+     "Где ты живёшь?",
+     "Where do you live? (informal)"
+    ],
+    [
+     "Где вы живёте?",
+     "Where do you live? (formal)"
+    ],
+    [
+     "Я живу́ в О́ксфорде.",
+     "I live in Oxford."
+    ],
+    [
+     "Я учу́сь в университе́те.",
+     "I study at the university."
+    ],
+    [
+     "университе́т",
+     "university"
+    ],
+    [
+     "шко́ла",
+     "school"
+    ],
+    [
+     "уче́бник",
+     "textbook"
+    ],
+    [
+     "и",
+     "and"
+    ],
+    [
+     "и́ли",
+     "or"
+    ],
+    [
+     "сви́тер",
+     "sweater"
+    ],
+    [
+     "плащ",
+     "raincoat"
+    ],
+    [
+     "га́лстук",
+     "necktie"
+    ],
+    [
+     "костю́м",
+     "suit"
+    ],
+    [
+     "пиджа́к",
+     "blazer, suit jacket"
+    ],
+    [
+     "реме́нь",
+     "belt"
+    ],
+    [
+     "рюкза́к",
+     "backpack"
+    ],
+    [
+     "блу́зка",
+     "blouse"
+    ],
+    [
+     "ю́бка",
+     "skirt"
+    ],
+    [
+     "руба́шка",
+     "shirt"
+    ],
+    [
+     "ма́йка",
+     "tank top"
+    ],
+    [
+     "ку́ртка",
+     "jacket"
+    ],
+    [
+     "футбо́лка",
+     "T-shirt"
+    ],
+    [
+     "ко́фта",
+     "cardigan, light sweater"
+    ],
+    [
+     "ша́пка",
+     "winter hat"
+    ],
+    [
+     "су́мка",
+     "bag, purse"
+    ],
+    [
+     "пла́тье",
+     "dress"
+    ],
+    [
+     "пальто́",
+     "coat"
+    ],
+    [
+     "брю́ки",
+     "pants, trousers"
+    ],
+    [
+     "джи́нсы",
+     "jeans"
+    ],
+    [
+     "шо́рты",
+     "shorts"
+    ],
+    [
+     "кроссо́вки",
+     "sneakers"
+    ],
+    [
+     "ту́фли",
+     "shoes"
+    ],
+    [
+     "боти́нки",
+     "ankle boots"
+    ],
+    [
+     "сапоги́",
+     "tall boots"
+    ],
+    [
+     "носки́",
+     "socks"
+    ],
+    [
+     "очки́",
+     "glasses"
+    ],
+    [
+     "часы́",
+     "watch, clock"
+    ],
+    [
+     "компью́тер",
+     "computer"
+    ],
+    [
+     "при́нтер",
+     "printer"
+    ],
+    [
+     "фотоаппара́т",
+     "camera"
+    ],
+    [
+     "ра́дио",
+     "radio"
+    ],
+    [
+     "телефо́н",
+     "phone"
+    ],
+    [
+     "кни́га",
+     "book"
+    ],
+    [
+     "ру́чка",
+     "pen"
+    ],
+    [
+     "каранда́ш",
+     "pencil"
+    ],
+    [
+     "тетра́дь",
+     "notebook"
+    ],
+    [
+     "слова́рь",
+     "dictionary"
+    ],
+    [
+     "письмо́",
+     "letter"
+    ],
+    [
+     "па́спорт",
+     "passport"
+    ],
+    [
+     "дом",
+     "house"
+    ],
+    [
+     "маши́на",
+     "car"
+    ],
+    [
+     "газе́та",
+     "newspaper"
+    ],
+    [
+     "журна́л",
+     "magazine"
+    ],
+    [
+     "У меня́ есть…",
+     "I have…"
+    ],
+    [
+     "У тебя́ есть…?",
+     "Do you have…? (informal)"
+    ],
+    [
+     "У вас есть…?",
+     "Do you have…? (formal)"
+    ],
+    [
+     "Вот он!",
+     "Here it is! (masculine)"
+    ],
+    [
+     "чей / чья / чьё / чьи",
+     "whose (m / f / n / pl)"
+    ],
+    [
+     "твой",
+     "your (informal)"
+    ],
+    [
+     "наш",
+     "our"
+    ],
+    [
+     "ваш",
+     "your (formal/plural)"
+    ],
+    [
+     "его́",
+     "his"
+    ],
+    [
+     "её",
+     "her"
+    ],
+    [
+     "их",
+     "their"
+    ],
+    [
+     "знать",
+     "to know"
+    ],
+    [
+     "чита́ть",
+     "to read"
+    ],
+    [
+     "понима́ть",
+     "to understand"
+    ],
+    [
+     "изуча́ть",
+     "to study (a subject)"
+    ],
+    [
+     "писа́ть",
+     "to write"
+    ],
+    [
+     "говори́ть",
+     "to speak"
+    ],
+    [
+     "де́лать",
+     "to do, make"
+    ],
+    [
+     "рабо́тать",
+     "to work"
+    ],
+    [
+     "Что ты де́лаешь?",
+     "What are you doing?"
+    ],
+    [
+     "ру́сский язы́к",
+     "Russian language"
+    ],
+    [
+     "англи́йский язы́к",
+     "English language"
+    ],
+    [
+     "испа́нский язы́к",
+     "Spanish language"
+    ],
+    [
+     "францу́зский язы́к",
+     "French language"
+    ],
+    [
+     "неме́цкий язы́к",
+     "German language"
+    ],
+    [
+     "кита́йский язы́к",
+     "Chinese language"
+    ],
+    [
+     "япо́нский язы́к",
+     "Japanese language"
+    ],
+    [
+     "италья́нский язы́к",
+     "Italian language"
+    ],
+    [
+     "ара́бский язы́к",
+     "Arabic language"
+    ],
+    [
+     "по-ру́сски",
+     "in Russian"
+    ],
+    [
+     "по-англи́йски",
+     "in English"
+    ],
+    [
+     "по-испа́нски",
+     "in Spanish"
+    ],
+    [
+     "по-францу́зски",
+     "in French"
+    ],
+    [
+     "по-неме́цки",
+     "in German"
+    ],
+    [
+     "по-кита́йски",
+     "in Chinese"
+    ],
+    [
+     "испа́нец / испа́нка",
+     "Spaniard (m / f)"
+    ],
+    [
+     "англича́нин / англича́нка",
+     "Englishman / Englishwoman"
+    ],
+    [
+     "англича́не",
+     "the English (people)"
+    ],
+    [
+     "не́мец / не́мка",
+     "German (m / f)"
+    ],
+    [
+     "ру́сские",
+     "Russians"
+    ],
+    [
+     "америка́нцы",
+     "Americans"
+    ],
+    [
+     "Кто вы по национа́льности?",
+     "What is your nationality?"
+    ],
+    [
+     "На како́м языке́ вы говори́те?",
+     "What language do you speak?"
+    ],
+    [
+     "Како́й язы́к вы зна́ете?",
+     "What language do you know?"
+    ],
+    [
+     "бы́стро",
+     "quickly"
+    ],
+    [
+     "ме́дленно",
+     "slowly"
+    ],
+    [
+     "немно́го",
+     "a little"
+    ],
+    [
+     "ра́ньше",
+     "before, previously"
+    ],
+    [
+     "э́тот / э́та / э́то / э́ти",
+     "this / these"
+    ],
+    [
+     "како́й",
+     "what kind of, which"
+    ],
+    [
+     "бе́лый",
+     "white"
+    ],
+    [
+     "чёрный",
+     "black"
+    ],
+    [
+     "кра́сный",
+     "red"
+    ],
+    [
+     "си́ний",
+     "blue"
+    ],
+    [
+     "зелёный",
+     "green"
+    ],
+    [
+     "но́вый",
+     "new"
+    ],
+    [
+     "ста́рый",
+     "old"
+    ],
+    [
+     "большо́й",
+     "big"
+    ],
+    [
+     "ма́ленький",
+     "small"
+    ],
+    [
+     "краси́вый",
+     "beautiful, pretty"
+    ],
+    [
+     "интере́сный",
+     "interesting"
+    ],
+    [
+     "дорого́й",
+     "expensive"
+    ],
+    [
+     "ноль",
+     "0"
+    ],
+    [
+     "оди́н",
+     "1"
+    ],
+    [
+     "два",
+     "2"
+    ],
+    [
+     "три",
+     "3"
+    ],
+    [
+     "четы́ре",
+     "4"
+    ],
+    [
+     "пять",
+     "5"
+    ],
+    [
+     "шесть",
+     "6"
+    ],
+    [
+     "семь",
+     "7"
+    ],
+    [
+     "во́семь",
+     "8"
+    ],
+    [
+     "де́вять",
+     "9"
+    ],
+    [
+     "де́сять",
+     "10"
+    ],
+    [
+     "учи́ться",
+     "to be a student, go to school"
+    ],
+    [
+     "занима́ться",
+     "to do homework, study"
+    ],
+    [
+     "люби́ть",
+     "to love, like"
+    ],
+    [
+     "ду́мать",
+     "to think"
+    ],
+    [
+     "Я учу́сь на пе́рвом ку́рсе.",
+     "I'm a freshman."
+    ],
+    [
+     "курс",
+     "year of college"
+    ],
+    [
+     "специа́льность",
+     "major"
+    ],
+    [
+     "Кака́я у вас специа́льность?",
+     "What's your major?"
+    ],
+    [
+     "факульте́т",
+     "department, school (of a university)"
+    ],
+    [
+     "библиоте́ка",
+     "library"
+    ],
+    [
+     "общежи́тие",
+     "dormitory"
+    ],
+    [
+     "кварти́ра",
+     "apartment"
+    ],
+    [
+     "го́род",
+     "city"
+    ],
+    [
+     "ле́кция",
+     "lecture"
+    ],
+    [
+     "рабо́та",
+     "work, job"
+    ],
+    [
+     "эконо́мика",
+     "economics"
+    ],
+    [
+     "исто́рия",
+     "history"
+    ],
+    [
+     "психоло́гия",
+     "psychology"
+    ],
+    [
+     "матема́тика",
+     "math"
+    ],
+    [
+     "литерату́ра",
+     "literature"
+    ],
+    [
+     "хи́мия",
+     "chemistry"
+    ],
+    [
+     "биоло́гия",
+     "biology"
+    ],
+    [
+     "му́зыка",
+     "music"
+    ],
+    [
+     "то́же",
+     "also (another person does it too)"
+    ],
+    [
+     "та́кже",
+     "also (same person does another thing)"
+    ],
+    [
+     "почему́?",
+     "why?"
+    ],
+    [
+     "потому́ что",
+     "because"
+    ],
+    [
+     "но",
+     "but (one subject)"
+    ],
+    [
+     "а",
+     "and/but (contrast of two subjects)"
+    ],
+    [
+     "О ком вы говори́те?",
+     "Who are you talking about?"
+    ],
+    [
+     "О чём вы говори́те?",
+     "What are you talking about?"
+    ],
+    [
+     "о нём / о ней / о них",
+     "about him / her / them"
+    ],
+    [
+     "В чём он?",
+     "What is he wearing?"
+    ],
+    [
+     "Я ду́маю, что…",
+     "I think that…"
+    ],
+    [
+     "тру́дный",
+     "difficult"
+    ],
+    [
+     "ску́чный",
+     "boring"
+    ],
+    [
+     "Ско́лько сейча́с вре́мени?",
+     "What time is it?"
+    ],
+    [
+     "Во ско́лько?",
+     "At what time?"
+    ],
+    [
+     "Сейча́с час.",
+     "It's one o'clock."
+    ],
+    [
+     "два часа́",
+     "two o'clock"
+    ],
+    [
+     "пять часо́в",
+     "five o'clock"
+    ],
+    [
+     "оди́ннадцать",
+     "11"
+    ],
+    [
+     "двена́дцать",
+     "12"
+    ],
+    [
+     "у́тром",
+     "in the morning"
+    ],
+    [
+     "днём",
+     "in the afternoon"
+    ],
+    [
+     "ве́чером",
+     "in the evening"
+    ],
+    [
+     "но́чью",
+     "at night"
+    ],
+    [
+     "сего́дня",
+     "today"
+    ],
+    [
+     "сейча́с",
+     "now"
+    ],
+    [
+     "обы́чно",
+     "usually"
+    ],
+    [
+     "понеде́льник",
+     "Monday"
+    ],
+    [
+     "вто́рник",
+     "Tuesday"
+    ],
+    [
+     "среда́",
+     "Wednesday"
+    ],
+    [
+     "четве́рг",
+     "Thursday"
+    ],
+    [
+     "пя́тница",
+     "Friday"
+    ],
+    [
+     "суббо́та",
+     "Saturday"
+    ],
+    [
+     "воскресе́нье",
+     "Sunday"
+    ],
+    [
+     "Како́й сего́дня день?",
+     "What day is it today?"
+    ],
+    [
+     "В како́й день?",
+     "On what day?"
+    ],
+    [
+     "В каки́е дни?",
+     "On which days?"
+    ],
+    [
+     "во вто́рник",
+     "on Tuesday"
+    ],
+    [
+     "в сре́ду",
+     "on Wednesday"
+    ],
+    [
+     "в пя́тницу",
+     "on Friday"
+    ],
+    [
+     "встава́ть",
+     "to get up"
+    ],
+    [
+     "одева́ться",
+     "to get dressed"
+    ],
+    [
+     "за́втракать",
+     "to eat breakfast"
+    ],
+    [
+     "обе́дать",
+     "to eat lunch"
+    ],
+    [
+     "у́жинать",
+     "to eat dinner"
+    ],
+    [
+     "смотре́ть телеви́зор",
+     "to watch TV"
+    ],
+    [
+     "ложи́ться спать",
+     "to go to bed"
+    ],
+    [
+     "отдыха́ть",
+     "to rest, relax"
+    ],
+    [
+     "опа́здывать",
+     "to be late"
+    ],
+    [
+     "идти́",
+     "to go (on foot, within a city)"
+    ],
+    [
+     "е́хать",
+     "to go (by vehicle)"
+    ],
+    [
+     "Куда́ ты идёшь?",
+     "Where are you going?"
+    ],
+    [
+     "где",
+     "where (location)"
+    ],
+    [
+     "куда́",
+     "where to (direction)"
+    ],
+    [
+     "домо́й",
+     "(going) home"
+    ],
+    [
+     "до́ма",
+     "at home"
+    ],
+    [
+     "рестора́н",
+     "restaurant"
+    ],
+    [
+     "кино́",
+     "movie theater, the movies"
+    ],
+    [
+     "теа́тр",
+     "theater"
+    ],
+    [
+     "музе́й",
+     "museum"
+    ],
+    [
+     "конце́рт",
+     "concert"
+    ],
+    [
+     "уро́к",
+     "lesson, class"
+    ],
+    [
+     "заня́тия",
+     "classes"
+    ],
+    [
+     "класс",
+     "classroom; grade in school"
+    ],
+    [
+     "на маши́не",
+     "by car"
+    ],
+    [
+     "на авто́бусе",
+     "by bus"
+    ],
+    [
+     "на метро́",
+     "by metro"
+    ],
+    [
+     "пешко́м",
+     "on foot"
+    ],
+    [
+     "Как ча́сто?",
+     "How often?"
+    ],
+    [
+     "всегда́",
+     "always"
+    ],
+    [
+     "ка́ждый день",
+     "every day"
+    ],
+    [
+     "ча́сто",
+     "often"
+    ],
+    [
+     "иногда́",
+     "sometimes"
+    ],
+    [
+     "ре́дко",
+     "rarely"
+    ],
+    [
+     "никогда́ не",
+     "never (needs не before the verb)"
+    ],
+    [
+     "до́лжен / должна́ / должны́",
+     "must, have to (m / f / pl)"
+    ],
+    [
+     "свобо́ден / свобо́дна / свобо́дны",
+     "free, not busy (m / f / pl)"
+    ],
+    [
+     "Дава́йте пойдём в теа́тр!",
+     "Let's go to the theater!"
+    ],
+    [
+     "Извини́те, я должна́ занима́ться.",
+     "Sorry, I have to study. (said by a woman)"
+    ],
+    [
+     "ходи́ть",
+     "to go on foot (regularly, or there and back)"
+    ],
+    [
+     "е́здить",
+     "to go by vehicle (regularly, or there and back)"
+    ],
+    [
+     "здесь",
+     "here (location)"
+    ],
+    [
+     "сюда́",
+     "here (direction: to here)"
+    ],
+    [
+     "там",
+     "there (location)"
+    ],
+    [
+     "туда́",
+     "there (direction: to there)"
+    ],
+    [
+     "да́ча",
+     "dacha, country house"
+    ],
+    [
+     "на да́чу",
+     "to the dacha"
+    ],
+    [
+     "на да́че",
+     "at the dacha"
+    ],
+    [
+     "магази́н",
+     "store"
+    ],
+    [
+     "бассе́йн",
+     "swimming pool"
+    ],
+    [
+     "парк",
+     "park"
+    ],
+    [
+     "мо́ре",
+     "sea"
+    ],
+    [
+     "дере́вня",
+     "village"
+    ],
+    [
+     "о́тпуск",
+     "vacation (time off work)"
+    ],
+    [
+     "вме́сте",
+     "together"
+    ],
+    [
+     "ле́том",
+     "in summer"
+    ],
+    [
+     "вчера́",
+     "yesterday"
+    ],
+    [
+     "пото́м",
+     "then, later"
+    ],
+    [
+     "ка́ждую суббо́ту",
+     "every Saturday"
+    ],
+    [
+     "ка́ждое воскресе́нье",
+     "every Sunday"
+    ],
+    [
+     "игра́ть в футбо́л",
+     "to play soccer"
+    ],
+    [
+     "игра́ть на гита́ре",
+     "to play guitar"
+    ],
+    [
+     "убира́ть ко́мнату",
+     "to clean the room"
+    ],
+    [
+     "слу́шать ра́дио",
+     "to listen to the radio"
+    ],
+    [
+     "спра́шивать",
+     "to ask"
+    ],
+    [
+     "иностра́нный язы́к",
+     "foreign language"
+    ],
+    [
+     "в общежи́тии",
+     "in a dorm"
+    ],
+    [
+     "ко́мната",
+     "room"
+    ],
+    [
+     "Каки́е ко́мнаты в ва́шем до́ме?",
+     "What rooms are in your house?"
+    ],
+    [
+     "гости́ная",
+     "living room"
+    ],
+    [
+     "столо́вая",
+     "dining room"
+    ],
+    [
+     "спа́льня",
+     "bedroom"
+    ],
+    [
+     "кабине́т",
+     "study, office"
+    ],
+    [
+     "ку́хня",
+     "kitchen"
+    ],
+    [
+     "на ку́хне",
+     "in the kitchen"
+    ],
+    [
+     "ва́нная",
+     "bathroom (bath/shower, no toilet)"
+    ],
+    [
+     "туале́т",
+     "toilet, restroom"
+    ],
+    [
+     "эта́ж",
+     "floor, story"
+    ],
+    [
+     "оди́н эта́ж, два этажа́",
+     "one story, two stories"
+    ],
+    [
+     "коммуна́льная кварти́ра",
+     "communal apartment (shared kitchen and bath)"
+    ],
+    [
+     "евроремо́нт",
+     "modern European-style renovation"
+    ],
+    [
+     "ме́бель",
+     "furniture (always singular)"
+    ],
+    [
+     "Кака́я у вас ме́бель до́ма?",
+     "What furniture do you have at home?"
+    ],
+    [
+     "дива́н",
+     "sofa, couch"
+    ],
+    [
+     "кре́сло",
+     "armchair"
+    ],
+    [
+     "журна́льный сто́лик",
+     "coffee table"
+    ],
+    [
+     "стол",
+     "table"
+    ],
+    [
+     "стул / сту́лья",
+     "chair / chairs"
+    ],
+    [
+     "пи́сьменный стол",
+     "desk"
+    ],
+    [
+     "ла́мпа",
+     "lamp"
+    ],
+    [
+     "торше́р",
+     "floor lamp"
+    ],
+    [
+     "карти́на",
+     "painting, picture"
+    ],
+    [
+     "фотогра́фия",
+     "photograph"
+    ],
+    [
+     "ико́на",
+     "icon (religious painting)"
+    ],
+    [
+     "ва́за",
+     "vase"
+    ],
+    [
+     "цветы́",
+     "flowers"
+    ],
+    [
+     "крова́ть",
+     "bed"
+    ],
+    [
+     "шкаф",
+     "wardrobe, cabinet"
+    ],
+    [
+     "зе́ркало",
+     "mirror"
+    ],
+    [
+     "ту́мбочка",
+     "nightstand"
+    ],
+    [
+     "комо́д",
+     "dresser, chest of drawers"
+    ],
+    [
+     "кни́жная по́лка",
+     "bookshelf"
+    ],
+    [
+     "холоди́льник",
+     "refrigerator"
+    ],
+    [
+     "плита́",
+     "stove"
+    ],
+    [
+     "ковёр / ковры́",
+     "rug, carpet / rugs"
+    ],
+    [
+     "окно́",
+     "window"
+    ],
+    [
+     "стена́",
+     "wall"
+    ],
+    [
+     "пол",
+     "floor (of a room)"
+    ],
+    [
+     "стои́т / стоя́т",
+     "is / are standing (upright things)"
+    ],
+    [
+     "виси́т / вися́т",
+     "is / are hanging"
+    ],
+    [
+     "лежи́т / лежа́т",
+     "is / are lying (flat things)"
+    ],
+    [
+     "на стене́",
+     "on the wall"
+    ],
+    [
+     "на полу́",
+     "on the floor"
+    ],
+    [
+     "на столе́",
+     "on the table"
+    ],
+    [
+     "сле́ва",
+     "on the left"
+    ],
+    [
+     "спра́ва",
+     "on the right"
+    ],
+    [
+     "ря́дом",
+     "nearby, next to it"
+    ],
+    [
+     "да́льше",
+     "farther on"
+    ],
+    [
+     "Како́го цве́та…?",
+     "What color is…?"
+    ],
+    [
+     "жёлтый",
+     "yellow"
+    ],
+    [
+     "голубо́й",
+     "light blue"
+    ],
+    [
+     "фиоле́товый",
+     "purple"
+    ],
+    [
+     "ро́зовый",
+     "pink"
+    ],
+    [
+     "се́рый",
+     "gray"
+    ],
+    [
+     "кори́чневый",
+     "brown"
+    ],
+    [
+     "бе́жевый",
+     "beige"
+    ],
+    [
+     "ора́нжевый",
+     "orange"
+    ],
+    [
+     "хоте́ть",
+     "to want"
+    ],
+    [
+     "Я хочу́ жить в Москве́.",
+     "I want to live in Moscow."
+    ],
+    [
+     "В како́м го́роде вы хоти́те жить?",
+     "What city do you want to live in?"
+    ],
+    [
+     "У меня́ нет…",
+     "I don't have…"
+    ],
+    [
+     "у тебя́ / у него́ / у неё",
+     "you have / he has / she has"
+    ],
+    [
+     "у нас / у вас / у них",
+     "we have / you have / they have"
+    ],
+    [
+     "У кого́?",
+     "Who has…?"
+    ],
+    [
+     "— У вас есть маши́на? — Да, есть.",
+     "— Do you have a car? — Yes, I do."
+    ],
+    [
+     "— Нет, маши́ны нет.",
+     "— No, I don't have a car."
+    ],
+    [
+     "Его́ нет. / Её нет.",
+     "He's (it's) not here. / She's not here."
+    ],
+    [
+     "Их нет.",
+     "They're not here."
+    ],
+    [
+     "Здесь нет кни́ги.",
+     "There's no book here."
+    ],
+    [
+     "из",
+     "from (+ genitive)"
+    ],
+    [
+     "Я из Миссиси́пи.",
+     "I'm from Mississippi."
+    ],
+    [
+     "Са́ша из Москвы́.",
+     "Sasha is from Moscow."
+    ],
+    [
+     "напро́тив",
+     "opposite, across from (+ genitive)"
+    ],
+    [
+     "кот",
+     "cat (male)"
+    ],
+    [
+     "соба́ка",
+     "dog"
+    ],
+    [
+     "два кота́",
+     "two cats"
+    ],
+    [
+     "четы́ре соба́ки",
+     "four dogs"
     ],
     [
      "Как зову́т ва́шу ма́му?",
@@ -4917,10 +6477,6 @@
     [
      "Как зову́т ва́шего па́пу?",
      "What is your dad's name?"
-    ],
-    [
-     "Где вы живёте?",
-     "Where do you live?"
     ],
     [
      "Где живу́т ва́ши ма́ма и па́па?",
@@ -4991,10 +6547,6 @@
      "What do you study?"
     ],
     [
-     "Кака́я у вас специа́льность?",
-     "What is your major?"
-    ],
-    [
      "Почему́ вы изуча́ете ру́сский язы́к?",
      "Why do you study Russian?"
     ],
@@ -5015,16 +6567,8 @@
      "Where do you usually do homework?"
     ],
     [
-     "Кто вы по национа́льности?",
-     "What nationality are you?"
-    ],
-    [
      "Кто по национа́льности ва́ша ба́бушка?",
      "What nationality is your grandma?"
-    ],
-    [
-     "Како́й сего́дня день?",
-     "What day is it today?"
     ],
     [
      "В каки́е дни у вас ру́сский язы́к?",
@@ -5033,10 +6577,6 @@
     [
      "В каки́е дни вы не у́читесь?",
      "What days don't you have class?"
-    ],
-    [
-     "Ско́лько сейча́с вре́мени?",
-     "What time is it now?"
     ],
     [
      "Во ско́лько у вас ру́сский язы́к?",
@@ -7648,6 +9188,488 @@
     "Како́го цве́та ва́ша маши́на?",
     "У вас в гости́ной есть кре́сло?",
     "У вас есть да́ча?"
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "title": "Меня́ зову́т Джон",
+   "en": "My name is John (Ch. 1–3)",
+   "text": "Здра́вствуйте! Меня́ зову́т Джон Смит. Я америка́нец. Я живу́ в Босто́не. Мою́ ма́му зову́т Мэ́ри, она́ преподава́тельница. Моего́ па́пу зову́т Ро́берт, он инжене́р. У меня́ есть сестра́. Её зову́т Энн. Она́ живёт в Нью-Йо́рке. До́ма мы говори́м по-англи́йски. Моя́ ба́бушка ру́сская, и я немно́го понима́ю по-ру́сски. Я хорошо́ чита́ю и пишу́ по-англи́йски и по-испа́нски. Сейча́с я изуча́ю ру́сский язы́к. У меня́ есть ста́рая маши́на. Она́ ма́ленькая и си́няя. В рюкзаке́ у меня́ кни́ги, тетра́дь и компью́тер.",
+   "textEn": "Hello! My name is John Smith. I'm American. I live in Boston. My mom's name is Mary, she's a teacher. My dad's name is Robert, he's an engineer. I have a sister. Her name is Ann. She lives in New York. At home we speak English. My grandma is Russian, and I understand a little Russian. I read and write English and Spanish well. Now I'm studying Russian. I have an old car. It's small and dark blue. In my backpack I have books, a notebook and a computer.",
+   "qs": [
+    {
+     "q": "Кто Джон по национа́льности?",
+     "a": "Он америка́нец.",
+     "opts": [
+      "Он ру́сский.",
+      "Он англича́нин.",
+      "Он мексика́нец."
+     ],
+     "en": "What nationality is John?"
+    },
+    {
+     "q": "Где живёт Джон?",
+     "a": "В Босто́не.",
+     "opts": [
+      "В Нью-Йо́рке.",
+      "В Москве́.",
+      "В Миссиси́пи."
+     ],
+     "en": "Where does John live?"
+    },
+    {
+     "q": "Как зову́т ма́му Джо́на?",
+     "a": "Мэ́ри.",
+     "opts": [
+      "Энн.",
+      "Ро́берт.",
+      "Ма́ша."
+     ],
+     "en": "What is John's mom's name?"
+    },
+    {
+     "q": "Кто па́па Джо́на по профе́ссии?",
+     "a": "Инжене́р.",
+     "opts": [
+      "Преподава́тель.",
+      "Студе́нт.",
+      "Врач."
+     ],
+     "en": "What is John's dad's job?"
+    },
+    {
+     "q": "Где живёт сестра́ Джо́на?",
+     "a": "В Нью-Йо́рке.",
+     "opts": [
+      "В Босто́не.",
+      "В Москве́.",
+      "В Ло́ндоне."
+     ],
+     "en": "Where does John's sister live?"
+    },
+    {
+     "q": "На како́м языке́ они́ говоря́т до́ма?",
+     "a": "По-англи́йски.",
+     "opts": [
+      "По-ру́сски.",
+      "По-испа́нски.",
+      "По-францу́зски."
+     ],
+     "en": "What language do they speak at home?"
+    },
+    {
+     "q": "Кто по национа́льности ба́бушка Джо́на?",
+     "a": "Она́ ру́сская.",
+     "opts": [
+      "Она́ америка́нка.",
+      "Она́ мексика́нка.",
+      "Она́ англича́нка."
+     ],
+     "en": "What nationality is John's grandma?"
+    },
+    {
+     "q": "Кака́я у Джо́на маши́на?",
+     "a": "Ста́рая, ма́ленькая и си́няя.",
+     "opts": [
+      "Но́вая, больша́я и чёрная.",
+      "Ста́рая, больша́я и кра́сная.",
+      "Но́вая, ма́ленькая и бе́лая."
+     ],
+     "en": "What kind of car does John have?"
+    },
+    {
+     "q": "Что у Джо́на в рюкзаке́?",
+     "a": "Кни́ги, тетра́дь и компью́тер.",
+     "opts": [
+      "Оде́жда и часы́.",
+      "Газе́ты и журна́лы.",
+      "Фотогра́фии и слова́рь."
+     ],
+     "en": "What's in John's backpack?"
+    }
+   ]
+  },
+  {
+   "title": "Студе́нтка Ле́на",
+   "en": "Lena the student (Ch. 4)",
+   "text": "Ле́на — ру́сская студе́нтка. Она́ у́чится в Моско́вском университе́те. Она́ на второ́м ку́рсе. Её специа́льность — хи́мия. Ещё она́ изуча́ет англи́йский язы́к, потому́ что она́ хо́чет рабо́тать в Аме́рике. Ле́на ду́мает, что англи́йская грамма́тика тру́дная, но интере́сная. Ле́на живёт в общежи́тии. Она́ обы́чно занима́ется в библиоте́ке. Библиоте́ка в университе́те больша́я и хоро́шая. Её сосе́дку зову́т Ка́тя. Ка́тя то́же на второ́м ку́рсе, а её специа́льность — исто́рия. Ка́тя лю́бит ру́сскую литерату́ру. Вчера́ Ле́на и Ка́тя слу́шали ле́кцию о ру́сской му́зыке.",
+   "textEn": "Lena is a Russian student. She studies at Moscow University. She's in her second year. Her major is chemistry. She also studies English, because she wants to work in America. Lena thinks English grammar is hard but interesting. Lena lives in the dorm. She usually studies in the library. The university library is big and good. Her roommate's name is Katya. Katya is also in her second year, and her major is history. Katya loves Russian literature. Yesterday Lena and Katya listened to a lecture about Russian music.",
+   "qs": [
+    {
+     "q": "Где у́чится Ле́на?",
+     "a": "В Моско́вском университе́те.",
+     "opts": [
+      "В Миссиси́пском университе́те.",
+      "В общежи́тии.",
+      "В библиоте́ке."
+     ],
+     "en": "Where does Lena go to school?"
+    },
+    {
+     "q": "На како́м ку́рсе Ле́на?",
+     "a": "На второ́м ку́рсе.",
+     "opts": [
+      "На пе́рвом ку́рсе.",
+      "На тре́тьем ку́рсе.",
+      "На четвёртом ку́рсе."
+     ],
+     "en": "What year is Lena in?"
+    },
+    {
+     "q": "Кака́я у Ле́ны специа́льность?",
+     "a": "Хи́мия.",
+     "opts": [
+      "Исто́рия.",
+      "Англи́йский язы́к.",
+      "Литерату́ра."
+     ],
+     "en": "What is Lena's major?"
+    },
+    {
+     "q": "Почему́ Ле́на изуча́ет англи́йский язы́к?",
+     "a": "Потому́ что она́ хо́чет рабо́тать в Аме́рике.",
+     "opts": [
+      "Потому́ что её ма́ма америка́нка.",
+      "Потому́ что англи́йский язы́к нетру́дный.",
+      "Потому́ что Ка́тя говори́т по-англи́йски."
+     ],
+     "en": "Why does Lena study English?"
+    },
+    {
+     "q": "Что Ле́на ду́мает об англи́йской грамма́тике?",
+     "a": "Она́ тру́дная, но интере́сная.",
+     "opts": [
+      "Она́ лёгкая и интере́сная.",
+      "Она́ ску́чная.",
+      "Она́ нетру́дная."
+     ],
+     "en": "What does Lena think about English grammar?"
+    },
+    {
+     "q": "Где Ле́на обы́чно занима́ется?",
+     "a": "В библиоте́ке.",
+     "opts": [
+      "В общежи́тии.",
+      "До́ма.",
+      "На ле́кции."
+     ],
+     "en": "Where does Lena usually study?"
+    },
+    {
+     "q": "Как зову́т сосе́дку Ле́ны?",
+     "a": "Ка́тя.",
+     "opts": [
+      "Ма́ша.",
+      "Ве́ра.",
+      "Ле́на."
+     ],
+     "en": "What's Lena's roommate's name?"
+    },
+    {
+     "q": "Что лю́бит Ка́тя?",
+     "a": "Ру́сскую литерату́ру.",
+     "opts": [
+      "Хи́мию.",
+      "Англи́йскую грамма́тику.",
+      "Америка́нскую му́зыку."
+     ],
+     "en": "What does Katya love?"
+    },
+    {
+     "q": "Что Ле́на и Ка́тя де́лали вчера́?",
+     "a": "Слу́шали ле́кцию о ру́сской му́зыке.",
+     "opts": [
+      "Смотре́ли фильм.",
+      "Рабо́тали в библиоте́ке.",
+      "Чита́ли журна́л."
+     ],
+     "en": "What did Lena and Katya do yesterday?"
+    }
+   ]
+  },
+  {
+   "title": "День Ми́ши",
+   "en": "Misha's day (Ch. 5)",
+   "text": "Ми́ша — америка́нский студе́нт в Москве́. Ка́ждый день он встаёт в семь часо́в. У́тром он за́втракает и одева́ется. В во́семь часо́в он е́дет в университе́т на метро́. У него́ ру́сский язы́к в понеде́льник, в сре́ду и в пя́тницу в де́вять часо́в. Во вто́рник и в четве́рг у него́ исто́рия. Днём, в час, он обе́дает в кафе́. Пото́м он занима́ется в библиоте́ке. Ве́чером он у́жинает до́ма и смо́трит телеви́зор. Он обы́чно ложи́тся спать в оди́ннадцать часо́в. В суббо́ту Ми́ша не у́чится. Он отдыха́ет: хо́дит в кино́ и́ли гуля́ет в па́рке. В воскресе́нье он ча́сто е́здит на да́чу.",
+   "textEn": "Misha is an American student in Moscow. Every day he gets up at 7. In the morning he eats breakfast and gets dressed. At 8 he takes the metro to the university. He has Russian on Monday, Wednesday and Friday at 9. On Tuesday and Thursday he has history. In the afternoon, at 1, he eats lunch at a café. Then he studies in the library. In the evening he eats dinner at home and watches TV. He usually goes to bed at 11. On Saturday Misha doesn't have class. He relaxes: he goes to the movies or walks in the park. On Sunday he often goes to the dacha.",
+   "qs": [
+    {
+     "q": "Во ско́лько Ми́ша встаёт?",
+     "a": "В семь часо́в.",
+     "opts": [
+      "В во́семь часо́в.",
+      "В де́вять часо́в.",
+      "В час."
+     ],
+     "en": "What time does Misha get up?"
+    },
+    {
+     "q": "Как Ми́ша е́дет в университе́т?",
+     "a": "На метро́.",
+     "opts": [
+      "На маши́не.",
+      "На авто́бусе.",
+      "Он идёт пешко́м."
+     ],
+     "en": "How does Misha get to the university?"
+    },
+    {
+     "q": "В каки́е дни у Ми́ши ру́сский язы́к?",
+     "a": "В понеде́льник, в сре́ду и в пя́тницу.",
+     "opts": [
+      "Во вто́рник и в четве́рг.",
+      "В суббо́ту и в воскресе́нье.",
+      "Ка́ждый день."
+     ],
+     "en": "What days does Misha have Russian?"
+    },
+    {
+     "q": "Что у Ми́ши во вто́рник и в четве́рг?",
+     "a": "Исто́рия.",
+     "opts": [
+      "Ру́сский язы́к.",
+      "Хи́мия.",
+      "Литерату́ра."
+     ],
+     "en": "What does Misha have on Tuesday and Thursday?"
+    },
+    {
+     "q": "Где Ми́ша обе́дает?",
+     "a": "В кафе́.",
+     "opts": [
+      "До́ма.",
+      "В общежи́тии.",
+      "В библиоте́ке."
+     ],
+     "en": "Where does Misha eat lunch?"
+    },
+    {
+     "q": "Что Ми́ша де́лает ве́чером?",
+     "a": "У́жинает до́ма и смо́трит телеви́зор.",
+     "opts": [
+      "Занима́ется в библиоте́ке.",
+      "Хо́дит в кино́.",
+      "Е́дет на да́чу."
+     ],
+     "en": "What does Misha do in the evening?"
+    },
+    {
+     "q": "Во ско́лько Ми́ша ложи́тся спать?",
+     "a": "В оди́ннадцать часо́в.",
+     "opts": [
+      "В двена́дцать часо́в.",
+      "В де́сять часо́в.",
+      "В час но́чи."
+     ],
+     "en": "What time does Misha go to bed?"
+    },
+    {
+     "q": "Что Ми́ша де́лает в суббо́ту?",
+     "a": "Хо́дит в кино́ и́ли гуля́ет в па́рке.",
+     "opts": [
+      "Слу́шает ле́кции.",
+      "Рабо́тает.",
+      "Занима́ется в библиоте́ке."
+     ],
+     "en": "What does Misha do on Saturday?"
+    },
+    {
+     "q": "Куда́ Ми́ша ча́сто е́здит в воскресе́нье?",
+     "a": "На да́чу.",
+     "opts": [
+      "В университе́т.",
+      "В Аме́рику.",
+      "В теа́тр."
+     ],
+     "en": "Where does Misha often go on Sunday?"
+    }
+   ]
+  },
+  {
+   "title": "Дава́й пойдём!",
+   "en": "Let's go! — a phone call (Ch. 5)",
+   "text": "— Алло́! Ва́ня, э́то ты?\n— Я. Приве́т, О́ля!\n— Слу́шай, что ты де́лаешь в суббо́ту ве́чером?\n— В суббо́ту? Ничего́. Я свобо́ден.\n— Хо́чешь пойти́ в теа́тр?\n— С удово́льствием! А во ско́лько?\n— В семь часо́в.\n— Хорошо́. А в воскресе́нье ты свобо́дна? Дава́й пое́дем на да́чу!\n— Нет, извини́. В воскресе́нье я должна́ занима́ться. В понеде́льник у меня́ экза́мен.\n— Поня́тно. Ну, до суббо́ты!\n— Пока́!",
+   "textEn": "— Hello! Vanya, is that you?\n— It's me. Hi, Olya!\n— Listen, what are you doing Saturday evening?\n— Saturday? Nothing. I'm free.\n— Want to go to the theater?\n— I'd love to! What time?\n— At 7.\n— OK. And are you free on Sunday? Let's go to the dacha!\n— No, sorry. On Sunday I have to study. I have an exam on Monday.\n— Got it. Well, see you Saturday!\n— Bye!",
+   "qs": [
+    {
+     "q": "Кто звони́т Ва́не?",
+     "a": "О́ля.",
+     "opts": [
+      "Ка́тя.",
+      "Ма́ма.",
+      "Ми́ша."
+     ],
+     "en": "Who is calling Vanya?"
+    },
+    {
+     "q": "Что Ва́ня де́лает в суббо́ту ве́чером?",
+     "a": "Ничего́, он свобо́ден.",
+     "opts": [
+      "Он до́лжен занима́ться.",
+      "Он рабо́тает.",
+      "Он е́дет на да́чу."
+     ],
+     "en": "What is Vanya doing Saturday evening?"
+    },
+    {
+     "q": "Куда́ О́ля хо́чет пойти́?",
+     "a": "В теа́тр.",
+     "opts": [
+      "В кино́.",
+      "На конце́рт.",
+      "В рестора́н."
+     ],
+     "en": "Where does Olya want to go?"
+    },
+    {
+     "q": "Во ско́лько они́ иду́т в теа́тр?",
+     "a": "В семь часо́в.",
+     "opts": [
+      "В шесть часо́в.",
+      "В во́семь часо́в.",
+      "В два часа́."
+     ],
+     "en": "What time are they going to the theater?"
+    },
+    {
+     "q": "Куда́ Ва́ня хо́чет пое́хать в воскресе́нье?",
+     "a": "На да́чу.",
+     "opts": [
+      "В теа́тр.",
+      "В Москву́.",
+      "В библиоте́ку."
+     ],
+     "en": "Where does Vanya want to go on Sunday?"
+    },
+    {
+     "q": "Почему́ О́ля не мо́жет в воскресе́нье?",
+     "a": "Она́ должна́ занима́ться.",
+     "opts": [
+      "Она́ должна́ рабо́тать.",
+      "Она́ е́дет на да́чу.",
+      "Она́ свобо́дна."
+     ],
+     "en": "Why can't Olya go on Sunday?"
+    },
+    {
+     "q": "Что у О́ли в понеде́льник?",
+     "a": "Экза́мен.",
+     "opts": [
+      "Конце́рт.",
+      "Ле́кция в семь часо́в.",
+      "Ничего́."
+     ],
+     "en": "What does Olya have on Monday?"
+    },
+    {
+     "q": "Ва́ня — па́рень (a guy). Как он говори́т «I'm free»?",
+     "a": "Я свобо́ден.",
+     "opts": [
+      "Я свобо́дна.",
+      "Я свобо́дны.",
+      "Я свобо́дно."
+     ],
+     "en": "How does Vanya, a guy, say 'I'm free'?"
+    }
+   ]
+  },
+  {
+   "title": "Но́вая кварти́ра",
+   "en": "The new apartment (Ch. 6)",
+   "text": "Меня́ зову́т Вади́м. Я живу́ в Санкт-Петербу́рге. У меня́ но́вая кварти́ра. Она́ небольша́я, но о́чень краси́вая. В кварти́ре две ко́мнаты: гости́ная и спа́льня. Ещё есть ку́хня и ва́нная. В гости́ной стоя́т дива́н, два кре́сла и телеви́зор. На полу́ лежи́т большо́й кра́сный ковёр. На стене́ вися́т фотогра́фии. В спа́льне стоя́т крова́ть, пи́сьменный стол и шкаф. Компью́тер стои́т на столе́. У меня́ ещё нет холоди́льника. Моя́ сестра́ Ки́ра живёт в э́том до́ме на пя́том этаже́, а я живу́ на тре́тьем этаже́. У Ки́ры есть соба́ка, а у меня́ есть ко́шка.",
+   "textEn": "My name is Vadim. I live in St. Petersburg. I have a new apartment. It's not big, but very pretty. The apartment has two rooms: a living room and a bedroom. There's also a kitchen and a bathroom. In the living room there's a couch, two armchairs and a TV. A big red rug lies on the floor. Photos hang on the wall. In the bedroom there's a bed, a desk and a wardrobe. The computer is on the desk. I don't have a fridge yet. My sister Kira lives in this building on the 5th floor, and I live on the 3rd floor. Kira has a dog, and I have a cat.",
+   "qs": [
+    {
+     "q": "Где живёт Вади́м?",
+     "a": "В Санкт-Петербу́рге.",
+     "opts": [
+      "В Москве́.",
+      "В Ки́еве.",
+      "В Босто́не."
+     ],
+     "en": "Where does Vadim live?"
+    },
+    {
+     "q": "Ско́лько ко́мнат в кварти́ре?",
+     "a": "Две.",
+     "opts": [
+      "Одна́.",
+      "Три.",
+      "Четы́ре."
+     ],
+     "en": "How many rooms are in the apartment?"
+    },
+    {
+     "q": "Что стои́т в гости́ной?",
+     "a": "Дива́н, два кре́сла и телеви́зор.",
+     "opts": [
+      "Крова́ть, стол и шкаф.",
+      "Холоди́льник и плита́.",
+      "Два дива́на и ла́мпа."
+     ],
+     "en": "What's in the living room?"
+    },
+    {
+     "q": "Что лежи́т на полу́?",
+     "a": "Большо́й кра́сный ковёр.",
+     "opts": [
+      "Фотогра́фии.",
+      "Компью́тер.",
+      "Ма́ленький си́ний ковёр."
+     ],
+     "en": "What's on the floor?"
+    },
+    {
+     "q": "Что виси́т на стене́?",
+     "a": "Фотогра́фии.",
+     "opts": [
+      "Ковёр.",
+      "Ла́мпа.",
+      "Ико́на."
+     ],
+     "en": "What hangs on the wall?"
+    },
+    {
+     "q": "Где стои́т компью́тер?",
+     "a": "На столе́.",
+     "opts": [
+      "На полу́.",
+      "В гости́ной.",
+      "На ку́хне."
+     ],
+     "en": "Where is the computer?"
+    },
+    {
+     "q": "Чего́ ещё нет у Вади́ма?",
+     "a": "Холоди́льника.",
+     "opts": [
+      "Телеви́зора.",
+      "Крова́ти.",
+      "Шка́фа."
+     ],
+     "en": "What does Vadim not have yet?"
+    },
+    {
+     "q": "На како́м этаже́ живёт Вади́м?",
+     "a": "На тре́тьем этаже́.",
+     "opts": [
+      "На пя́том этаже́.",
+      "На пе́рвом этаже́.",
+      "На второ́м этаже́."
+     ],
+     "en": "What floor does Vadim live on?"
+    },
+    {
+     "q": "У кого́ есть соба́ка?",
+     "a": "У Ки́ры.",
+     "opts": [
+      "У Вади́ма.",
+      "У Вади́ма и Ки́ры.",
+      "Ни у кого́."
+     ],
+     "en": "Who has a dog?"
+    }
    ]
   }
  ]
