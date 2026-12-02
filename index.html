@@ -571,6 +571,8 @@ VIEWS.home = () => {
 
 /* ----- Flashcards with spaced repetition ----- */
 /* ----- Study all (Quizlet-style): every card once, then rounds of only the misses ----- */
+const autoSay = t => { if (S.settings.flashSpeak) TTS.say(t); };
+const speakChip = () => `<button class="chip ${S.settings.flashSpeak ? 'on' : ''}" data-s="1">Auto-read ${S.settings.flashSpeak ? 'on' : 'off'}</button>`;
 const uniqPool = () => { const seen = new Set(); return vocabPool().filter(v => !seen.has(v.ru) && seen.add(v.ru)); };
 VIEWS.studyall = (arg) => {
   const pool = uniqPool(); const byId = Object.fromEntries(pool.map(v => [v.id, v]));
@@ -583,13 +585,13 @@ VIEWS.studyall = (arg) => {
     const id = st.queue[0]; card = id ? { ...byId[id] } : null; flipped = false;
     if (!card) return roundEnd();
     card._front = dir === 'ru' || (dir === 'mix' && Math.random() < 0.5) ? 'ru' : 'en';
-    draw(); if (card._front === 'ru') TTS.say(card.ru);
+    draw(); if (card._front === 'ru') autoSay(card.ru);
   }
   function draw() {
     const ru = `<div class="big" lang="ru">${esc(card.ru)}</div>`, en = `<div class="mid">${esc(card.en)}</div>`;
     const done = st.roundSize - st.queue.length;
     app.innerHTML = `${topbar('Ка́рточки · All', { backTo: 'flash' })}
-      <div class="chips" id="dir">${[['ru','RU → EN'],['en','EN → RU'],['mix','Mixed']].map(([k,l]) => `<button class="chip ${dir===k?'on':''}" data-d="${k}">${l}</button>`).join('')}</div>
+      <div class="chips" id="dir">${[['ru','RU → EN'],['en','EN → RU'],['mix','Mixed']].map(([k,l]) => `<button class="chip ${dir===k?'on':''}" data-d="${k}">${l}</button>`).join('')}${speakChip()}</div>
       <div class="progress"><i style="width:${(done / st.roundSize) * 100}%"></i></div>
       <div class="card flash${flipped ? ' flipped' : ''}" id="fc">
         ${card._front === 'ru' ? ru : en}
@@ -600,12 +602,12 @@ VIEWS.studyall = (arg) => {
       ${flipped ? `<div class="row"><button class="btn bad" id="again">Didn't know</button><button class="btn good" id="got">Knew it</button></div>`
                 : `<button class="btn block ghost" id="flip">Show answer</button>`}
       <p class="hint center">Round ${st.round} · card ${done + 1} of ${st.roundSize} · ${st.missed.length} missed so far · progress saves automatically</p>`;
-    const flip = () => { flipped = true; draw(); if (card._front === 'en') TTS.say(card.ru); };
+    const flip = () => { flipped = true; draw(); if (card._front === 'en') autoSay(card.ru); };
     app.querySelector('#fc').onclick = e => { if (!e.target.closest('[data-say]') && !flipped) flip(); };
     const f = app.querySelector('#flip'); if (f) f.onclick = flip;
     const a = app.querySelector('#again'); if (a) a.onclick = () => grade(false);
     const g = app.querySelector('#got'); if (g) g.onclick = () => grade(true);
-    app.querySelector('#dir').onclick = e => { const b = e.target.closest('[data-d]'); if (!b) return; dir = S.settings.flashDir = b.dataset.d; save(); next(); };
+    app.querySelector('#dir').onclick = e => { if (e.target.closest('[data-s]')) { S.settings.flashSpeak = !S.settings.flashSpeak; save(); draw(); return; } const b = e.target.closest('[data-d]'); if (!b) return; dir = S.settings.flashDir = b.dataset.d; save(); next(); };
   }
   function grade(ok) {
     st.queue.shift();
@@ -651,7 +653,7 @@ VIEWS.flash = (arg) => {
     const showRu = dir === 'ru' || (dir === 'mix' && Math.random() < 0.5);
     card._front = showRu ? 'ru' : 'en';
     draw();
-    if (showRu) TTS.say(card.ru);
+    if (showRu) autoSay(card.ru);
   }
   function draw() {
     const front = card._front === 'ru'
@@ -661,7 +663,7 @@ VIEWS.flash = (arg) => {
       ? `<div class="mid">${esc(card.en)}</div>`
       : `<div class="big" lang="ru">${esc(card.ru)}</div>`;
     app.innerHTML = `${topbar('Ка́рточки')}
-      <div class="chips" id="dir">${[['ru','RU → EN'],['en','EN → RU'],['mix','Mixed']].map(([k,l]) => `<button class="chip ${dir===k?'on':''}" data-d="${k}">${l}</button>`).join('')}</div>
+      <div class="chips" id="dir">${[['ru','RU → EN'],['en','EN → RU'],['mix','Mixed']].map(([k,l]) => `<button class="chip ${dir===k?'on':''}" data-d="${k}">${l}</button>`).join('')}${speakChip()}</div>
       <div class="progress"><i style="width:${(done / total) * 100}%"></i></div>
       <div class="card flash${flipped ? ' flipped' : ''}" id="fc">
         ${front}
@@ -672,11 +674,11 @@ VIEWS.flash = (arg) => {
       ${flipped ? `<div class="row"><button class="btn bad" id="again">Didn't know</button><button class="btn good" id="got">Knew it</button></div>`
                 : `<button class="btn block ghost" id="flip">Show answer</button>`}
       <p class="hint center">${done} / ${total} · box ${(S.srs[card.id]?.box) || 0} of 5</p>`;
-    app.querySelector('#fc').onclick = e => { if (!e.target.closest('[data-say]') && !flipped) { flipped = true; draw(); if (card._front === 'en') TTS.say(card.ru); } };
-    const f = app.querySelector('#flip'); if (f) f.onclick = () => { flipped = true; draw(); if (card._front === 'en') TTS.say(card.ru); };
+    app.querySelector('#fc').onclick = e => { if (!e.target.closest('[data-say]') && !flipped) { flipped = true; draw(); if (card._front === 'en') autoSay(card.ru); } };
+    const f = app.querySelector('#flip'); if (f) f.onclick = () => { flipped = true; draw(); if (card._front === 'en') autoSay(card.ru); };
     const a = app.querySelector('#again'); if (a) a.onclick = () => grade(false);
     const g = app.querySelector('#got'); if (g) g.onclick = () => grade(true);
-    app.querySelector('#dir').onclick = e => { const b = e.target.closest('[data-d]'); if (!b) return; dir = S.settings.flashDir = b.dataset.d; save(); queue.unshift(card); next(); };
+    app.querySelector('#dir').onclick = e => { if (e.target.closest('[data-s]')) { S.settings.flashSpeak = !S.settings.flashSpeak; save(); draw(); return; } const b = e.target.closest('[data-d]'); if (!b) return; dir = S.settings.flashDir = b.dataset.d; save(); queue.unshift(card); next(); };
   }
   function grade(ok) {
     const r = S.srs[card.id] || { box: 0, due: 0 };
